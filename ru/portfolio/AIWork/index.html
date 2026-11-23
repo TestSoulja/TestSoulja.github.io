@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Инженерные кейсы с ИИ — Сергей Эккер</title>
+  <meta name="description" content="Шесть реальных проектов, доведённых до релиза с ИИ-напарником: платформа настольных игр, сервис авторизации, двуязычное портфолио, визуализации, Telegram-бот и Python-тулкит.">
+  <meta name="author" content="Sergei Ekker">
+  <meta name="theme-color" content="#040404">
+  <link rel="canonical" href="https://testsoulja.github.io/ru/portfolio/AIWork/">
+  <link rel="alternate" hreflang="en" href="https://testsoulja.github.io/portfolio/AIWork/">
+  <link rel="alternate" hreflang="ru" href="https://testsoulja.github.io/ru/portfolio/AIWork/">
+  <link rel="alternate" hreflang="x-default" href="https://testsoulja.github.io/portfolio/AIWork/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Инженерные кейсы с ИИ — Сергей Эккер">
+  <meta property="og:description" content="Шесть реальных проектов, собранных и выпущенных с ИИ-напарником: 1074 запроса, 763 теста, 192 E2E-сценария.">
+  <meta property="og:image" content="https://testsoulja.github.io/static/img/aiwork/og.jpg">
+  <meta property="og:url" content="https://testsoulja.github.io/ru/portfolio/AIWork/">
+
+  <link rel="icon" href="/static/img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400&amp;family=Poppins:wght@400;500;600;700&amp;family=Raleway:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="/static/css/style.css?v=3">
+</head>
+<body class="page-post aiwork-page">
+<div class="lang-switcher" role="group" aria-label="Язык">
+  <a href="/portfolio/AIWork/" hreflang="en" lang="en">EN</a>
+  <a class="is-active" href="/ru/portfolio/AIWork/" hreflang="ru" lang="ru" aria-current="true">RU</a>
+</div>
+
+<main class="aiwork" id="main">
+  <div class="aiwork-topline">
+    <a class="aiwork-back" href="/ru/#portfolio">Портфолио</a>
+    <a class="aiwork-gh" href="https://github.com/TestSoulja" target="_blank" rel="noopener">GitHub</a>
+  </div>
+
+  <header class="aiwork-hero">
+    <div class="aiwork-hero-top">
+      <div class="aiwork-hero-copy">
+        <p class="aiwork-eyebrow">Инженерные кейсы с ИИ · ноябрь 2026</p>
+        <h1>Как я довожу проекты до релиза<br><span>с ИИ в роли напарника</span></h1>
+        <p class="aiwork-lead">
+          Это не папка с демками: шесть проектов, которые работают, проходят тесты и отдают живые страницы.
+          Я ставлю цели, принимаю архитектурные решения и проверяю результат; ИИ делает основной объём работы
+          между этими решениями.
+        </p>
+        <div class="aiwork-actions">
+          <a class="aiwork-btn aiwork-btn--primary" href="#cases">Смотреть кейсы</a>
+          <a class="aiwork-btn aiwork-btn--ghost" href="https://github.com/TestSoulja" target="_blank" rel="noopener">Профиль на GitHub</a>
+        </div>
+      </div>
+
+      <nav class="aiwork-index" aria-label="Кейсы на странице">
+        <p class="aiwork-index-title">Кейс-бук</p>
+        <ol>
+          <li><a href="#case-board-games"><span>01</span>Настольные игры<em>В проде</em></a></li>
+          <li><a href="#case-auth"><span>02</span>Авторизация<em>В проде</em></a></li>
+          <li><a href="#case-site"><span>03</span>Сайт-портфолио<em>В проде</em></a></li>
+          <li><a href="#case-visual"><span>04</span>Visual Lab<em>В проде</em></a></li>
+          <li><a href="#case-kat"><span>05</span>Бот $kat_hair<em>Приватно</em></a></li>
+          <li><a href="#case-media"><span>06</span>MediaWorkers<em>Репозиторий</em></a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <ul class="aiwork-metrics" aria-label="Объём работы">
+      <li><b>18</b><span>дней работы</span></li>
+      <li><b>6</b><span>проектов</span></li>
+      <li><b>1074</b><span>запроса</span></li>
+      <li><b>68</b><span>релизов</span></li>
+      <li><b>763</b><span>автотеста</span></li>
+      <li><b>192</b><span>E2E-сценария</span></li>
+    </ul>
+    <p class="aiwork-scale">
+      В логе также: <b>37,6 млн</b> входных и <b>5,8 млн</b> выходных токенов, <b>2,66 млрд</b> чтений из кэша,
+      <b>$6.48</b> зафиксированной стоимости API. Часть запусков шла на бесплатных моделях, поэтому это нижняя оценка.
+    </p>
+  </header>
+
+  <section class="aiwork-section" id="capabilities">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">Компетенции</p>
+      <h2>Что доказывают эти проекты</h2>
+      <p>Шесть вещей, которые видны в кейсах, а не только в списке навыков.</p>
+    </div>
+
+    <div class="aiwork-grid aiwork-grid--3">
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">01</span>
+        <h3>Сначала план</h3>
+        <p>Восстанавливаю контекст, пишу критерии приёмки, разбиваю работу на вехи и получаю подтверждение плана до кода.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">02</span>
+        <h3>Full-stack</h3>
+        <p>Node.js, WebSocket, SQLite, Cloudflare Workers и статический фронтенд — от логики комнат и авторизации до деплоя.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">03</span>
+        <h3>Архитектура и миграции</h3>
+        <p>Версионирование состояния, переподключение, передача хода, миграции по Strangler Fig и обратная совместимость.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">04</span>
+        <h3>Контроль качества</h3>
+        <p>763 автотеста и 192 E2E-сценария. Регрессии и smoke-проверки до коммита, а не после багрепорта.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">05</span>
+        <h3>Безопасность и инфраструктура</h3>
+        <p>OAuth, HttpOnly-cookie, forward_auth в Caddy, ротация секретов, ACL, службы Windows и повторяемые скрипты.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">06</span>
+        <h3>Документация и агентный процесс</h3>
+        <p>AGENTS.md, короткие команды, синхронизация доков и контекст, который переживает сессию.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="aiwork-section" id="cases">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">Избранное</p>
+      <h2>Шесть проектов, один процесс</h2>
+      <p>В каждой карточке: задача, что сделано, стек и доказательства.</p>
+    </div>
+
+    <article id="case-board-games" class="aiwork-case aiwork-case--featured">
+      <div class="aiwork-case-media">
+        <img src="/static/img/aiwork/board-games.jpg" width="1200" height="750" alt="Лобби Board Games Online с полем кода комнаты и сеткой игр" loading="lazy" decoding="async">
+      </div>
+      <div class="aiwork-case-body">
+        <p class="aiwork-case-kicker">Full-stack · 14 игр · в проде</p>
+        <h3>Настольные игры онлайн</h3>
+        <p class="aiwork-case-lead">
+          Платформа для игры по сети: лобби, комнаты, боты, часы, аналитика, PWA и мобильный интерфейс.
+          От первого коммита до v1.12.1 — 13 дней.
+        </p>
+        <ul class="aiwork-points">
+          <li>14 игр: от крестиков-ноликов и шахмат до Дурака, Домино и «Перехвата».</li>
+          <li>Ядро комнат с версионированием состояния, переподключением и передачей хода; сервер — источник истины.</li>
+          <li>Аналитика на SQLite с <code>account_id</code>, отчёты, форма багрепорта и 192 E2E-сценария.</li>
+        </ul>
+        <ul class="aiwork-chips">
+          <li>Node.js</li><li>WebSocket</li><li>SQLite</li><li>Cloudflare Workers</li><li>Playwright</li>
+        </ul>
+        <div class="aiwork-case-foot">
+          <span class="aiwork-result">68 релизов · 686 тестов + 192 E2E</span>
+          <a class="aiwork-link" href="https://board-games-online.testersoulja.space/" target="_blank" rel="noopener">Живой сайт ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="aiwork-grid aiwork-grid--2">
+      <article id="case-auth" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/auth.jpg" width="1200" height="750" alt="Страница единого входа с кнопками Яндекс и Google" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">OAuth · безопасность · инфраструктура</p>
+          <h3>Единый сервис авторизации</h3>
+          <p class="aiwork-case-lead">Один вход для хаба и игр: Яндекс и Google, HttpOnly-cookie и forward_auth для Caddy.</p>
+          <ul class="aiwork-points">
+            <li>OAuth 2.0 с double-submit state и подписанной HMAC-cookie.</li>
+            <li><code>/api/verify</code> для Caddy: заголовки пользователя без дублирования логики в каждом приложении.</li>
+            <li>Ротация секретов, ACL, фикс утечки в логах и никаких внутренних id на странице входа.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>Node.js</li><li>OAuth 2.0</li><li>HMAC</li><li>Caddy</li><li>NSSM</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">68 тестов · v0.2.0 · 2 провайдера</span>
+            <a class="aiwork-link" href="https://auth.testersoulja.space/" target="_blank" rel="noopener">Живая страница ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-site" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/site.jpg" width="1200" height="750" alt="Шапка сайта-портфолио с пиксельным фоном и переключателем EN/RU" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">Frontend · i18n · без сборки</p>
+          <h3>Двуязычное портфолио</h3>
+          <p class="aiwork-case-lead">Статический личный сайт без фреймворка: EN/RU, свой лайтбокс и фильтр блога.</p>
+          <ul class="aiwork-points">
+            <li>Полный перевод EN/RU и переключатель, сохраняющий текущий раздел и позицию на странице.</li>
+            <li>Свой лайтбокс вместо GLightbox, фильтр на CSS/JS вместо Isotope, один SVG-спрайт иконок.</li>
+            <li>Ленивые изображения, клавиатурная навигация, canonical, hreflang и Open Graph.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">2 языка · 0 зависимостей</span>
+            <a class="aiwork-link" href="https://testsoulja.github.io/" target="_blank" rel="noopener">Живой сайт ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-visual" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/visual-lab.jpg" width="1200" height="750" alt="Страница Visual Lab с пятью интерактивными демо" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">Canvas · визуализации · GitHub Pages</p>
+          <h3>Visual Lab</h3>
+          <p class="aiwork-case-lead">Пять интерактивных экспериментов на одной странице: муравей Лэнгтона, математическая поверхность, гипотеза Коллатца, фрактальная черепаха и симулятор слота.</p>
+          <ul class="aiwork-points">
+            <li>Всё считается на Canvas 2D — без библиотек и сборки.</li>
+            <li>Одна страница с навигацией, адаптивом и поддержкой reduced-motion.</li>
+            <li>Старые разрозненные скрипты собраны в один опубликованный проект.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>Canvas 2D</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">5 демо · 1 страница · 0 зависимостей</span>
+            <a class="aiwork-link" href="https://testsoulja.github.io/visual-lab/" target="_blank" rel="noopener">Живой сайт ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-kat" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/kat-hair.jpg" width="1200" height="750" alt="Мобильное демо Telegram-бота $kat_hair для записи" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">Serverless · вебхуки · Telegram</p>
+          <h3>$kat_hair — бот записи</h3>
+          <p class="aiwork-case-lead">Бот-консультант для студии яркого окрашивания: подбор формата, цены, примеры работ и заявка администратору.</p>
+          <ul class="aiwork-points">
+            <li>Cloudflare Worker с проверкой секрета вебхука и состоянием в KV на 24 часа.</li>
+            <li>Сценарий из пяти шагов, приём фото и передача заявки в Telegram.</li>
+            <li>Мобильное демо и деплой через GitHub без собственного сервера.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>Cloudflare Workers</li><li>KV</li><li>Telegram Bot API</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">TTL 24 ч · хостинг $0</span>
+            <span class="aiwork-link aiwork-link--muted">Демо по запросу</span>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-media" class="aiwork-case aiwork-case--wide">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/mediaworkers.jpg" width="1200" height="750" alt="CLI MediaWorkers со списком команд" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">Python · CLI · рефакторинг</p>
+          <h3>MediaWorkers</h3>
+          <p class="aiwork-case-lead">Набор утилит для фото, PDF и видео, собранный в один пакет с единым CLI и тестами.</p>
+          <ul class="aiwork-points">
+            <li>12 команд: resize, pdf2png, rename, dedupe, copy-names, compress, merge и другие.</li>
+            <li>Модули images, files, video и downloaders плюс общий слой вывода.</li>
+            <li>Dry-run для опасных операций и понятная справка.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>Python</li><li>Pillow</li><li>moviepy</li><li>OpenCV</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">12 команд · 9 тестов</span>
+            <a class="aiwork-link" href="https://github.com/TestSoulja/MediaWorkers" target="_blank" rel="noopener">Репозиторий ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="aiwork-section" id="more">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">Остальное портфолио</p>
+      <h2>Другие работы на сайте</h2>
+      <p>Проекты со своими подробными страницами.</p>
+    </div>
+
+    <div class="aiwork-more">
+      <a class="aiwork-more-card" href="/ru/portfolio/PersonalProjects/">
+        <span class="aiwork-more-icon"><svg class="icon-svg" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-joystick"></use></svg></span>
+        <h3>Личные проекты</h3>
+        <p>Концепты моих проектов, которые сейчас находятся в разработке.</p>
+      </a>
+      <a class="aiwork-more-card" href="/ru/portfolio/SocialCasino/">
+        <span class="aiwork-more-icon"><svg class="icon-svg" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-piggy-bank"></use></svg></span>
+        <h3>Социальное казино</h3>
+        <p>Социальные казино-игры — коммерческий проект, в котором я участвовал.</p>
+      </a>
+      <a class="aiwork-more-card" href="/ru/portfolio/TelegramBots/">
+        <span class="aiwork-more-icon"><svg class="icon-svg" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-robot"></use></svg></span>
+        <h3>Telegram-боты</h3>
+        <p>Telegram-боты на Python для личного использования или на заказ.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="aiwork-section" id="process">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">Процесс</p>
+      <h2>Как устроена работа</h2>
+      <p>Цикл, который держит скорость, но не отдаёт контроль над результатом.</p>
+    </div>
+
+    <ol class="aiwork-steps">
+      <li><h3>Контекст</h3><p>Читаю AGENTS.md, документацию и код; восстанавливаю состояние до любых изменений.</p></li>
+      <li><h3>План</h3><p>Критерии приёмки, шаги и риски. Никакого production-кода до подтверждения.</p></li>
+      <li><h3>Подтверждение</h3><p>План согласуется или правится; открытые вопросы закрываются одним заходом.</p></li>
+      <li><h3>Реализация</h3><p>Небольшие изменения, по одной вехе, сервер остаётся источником истины.</p></li>
+      <li><h3>Проверка</h3><p>Юнит-тесты, E2E, smoke и взгляд на живую страницу — до коммита.</p></li>
+      <li><h3>Релиз</h3><p>Коммит, тег, деплой и синхронизация доков, чтобы следующая сессия стартовала чисто.</p></li>
+    </ol>
+
+    <div class="aiwork-note">
+      <h2>Короткие команды, длинный контекст</h2>
+      <p>
+        В работе используются короткие команды: <code>0План0</code>, <code>0Коммит0</code>,
+        <code>0Деплой0</code>, <code>0Синк доков0</code>. Детали живут в репозитории, а не в сообщении чата:
+        планы, правила, шаги деплоя и история записаны.
+      </p>
+      <p>
+        Именно это делает ИИ полезным на реальных проектах: не более длинный промпт, а задокументированный цикл,
+        который новая сессия подхватывает без старта с нуля.
+      </p>
+    </div>
+  </section>
+
+  <section class="aiwork-section" id="transparency">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">Прозрачность</p>
+      <h2>Как читать эту страницу</h2>
+    </div>
+    <div class="aiwork-note">
+      <p><strong>ИИ — исполнительный слой, а не автор.</strong> Приоритеты, архитектурные решения и приёмку результата я беру на себя.</p>
+      <p><strong>У каждой цифры есть источник:</strong> история git, прогон тестов или живая страница. Приватные репозитории описаны без ссылок, демо — по запросу.</p>
+      <p><strong>Стоимость — нижняя оценка.</strong> $6.48 — то, что записала локальная история OpenCode; часть запусков шла на бесплатных моделях.</p>
+      <p><strong>Секреты, токены и личные данные</strong> из логов и скриншотов здесь не публикуются.</p>
+    </div>
+  </section>
+
+  <footer class="aiwork-footer">
+    <span>Сергей Эккер · гейм-дизайнер и Python-разработчик</span>
+    <div class="aiwork-footer-links">
+      <a href="https://t.me/TerTro" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://github.com/TestSoulja" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:testersoulja@gmail.com">Email</a>
+      <a href="/ru/#portfolio">Портфолио</a>
+    </div>
+  </footer>
+</main>
+</body>
+</html>

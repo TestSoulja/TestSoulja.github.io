@@ -1,0 +1,345 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-assisted engineering — Sergei Ekker</title>
+  <meta name="description" content="Six real projects shipped with AI as a copilot: a board-games platform, an auth service, a bilingual portfolio, visualizations, a Telegram bot and a Python toolkit.">
+  <meta name="author" content="Sergei Ekker">
+  <meta name="theme-color" content="#040404">
+  <link rel="canonical" href="https://testsoulja.github.io/portfolio/AIWork/">
+  <link rel="alternate" hreflang="en" href="https://testsoulja.github.io/portfolio/AIWork/">
+  <link rel="alternate" hreflang="ru" href="https://testsoulja.github.io/ru/portfolio/AIWork/">
+  <link rel="alternate" hreflang="x-default" href="https://testsoulja.github.io/portfolio/AIWork/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:title" content="AI-assisted engineering — Sergei Ekker">
+  <meta property="og:description" content="Six real projects, built and shipped with AI as a copilot: 1,074 requests, 763 tests, 192 E2E scenarios.">
+  <meta property="og:image" content="https://testsoulja.github.io/static/img/aiwork/og.jpg">
+  <meta property="og:url" content="https://testsoulja.github.io/portfolio/AIWork/">
+
+  <link rel="icon" href="/static/img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400&amp;family=Poppins:wght@400;500;600;700&amp;family=Raleway:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="/static/css/style.css?v=3">
+</head>
+<body class="page-post aiwork-page">
+<div class="lang-switcher" role="group" aria-label="Language">
+  <a class="is-active" href="/portfolio/AIWork/" hreflang="en" lang="en" aria-current="true">EN</a>
+  <a href="/ru/portfolio/AIWork/" hreflang="ru" lang="ru">RU</a>
+</div>
+
+<main class="aiwork" id="main">
+  <div class="aiwork-topline">
+    <a class="aiwork-back" href="/#portfolio">Portfolio</a>
+    <a class="aiwork-gh" href="https://github.com/TestSoulja" target="_blank" rel="noopener">GitHub</a>
+  </div>
+
+  <header class="aiwork-hero">
+    <div class="aiwork-hero-top">
+      <div class="aiwork-hero-copy">
+        <p class="aiwork-eyebrow">AI-assisted engineering · November 2026</p>
+        <h1>How I ship real projects<br><span>with AI as a copilot</span></h1>
+        <p class="aiwork-lead">
+          Not a demo folder: six projects that run, pass tests and serve real pages. I set the goals,
+          make the architecture calls and review the result; AI does the heavy lifting between those decisions.
+        </p>
+        <div class="aiwork-actions">
+          <a class="aiwork-btn aiwork-btn--primary" href="#cases">Open the case book</a>
+          <a class="aiwork-btn aiwork-btn--ghost" href="https://github.com/TestSoulja" target="_blank" rel="noopener">GitHub profile</a>
+        </div>
+      </div>
+
+      <nav class="aiwork-index" aria-label="Cases on this page">
+        <p class="aiwork-index-title">Case book</p>
+        <ol>
+          <li><a href="#case-board-games"><span>01</span>Board Games Online<em>Live</em></a></li>
+          <li><a href="#case-auth"><span>02</span>Unified auth<em>Live</em></a></li>
+          <li><a href="#case-site"><span>03</span>Portfolio site<em>Live</em></a></li>
+          <li><a href="#case-visual"><span>04</span>Visual Lab<em>Live</em></a></li>
+          <li><a href="#case-kat"><span>05</span>$kat_hair bot<em>Private</em></a></li>
+          <li><a href="#case-media"><span>06</span>MediaWorkers<em>Repo</em></a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <ul class="aiwork-metrics" aria-label="Workload at a glance">
+      <li><b>18</b><span>active days</span></li>
+      <li><b>6</b><span>projects</span></li>
+      <li><b>1,074</b><span>requests</span></li>
+      <li><b>68</b><span>tagged releases</span></li>
+      <li><b>763</b><span>automated tests</span></li>
+      <li><b>192</b><span>E2E scenarios</span></li>
+    </ul>
+    <p class="aiwork-scale">
+      Also in the log: <b>37.6M</b> input and <b>5.8M</b> output tokens, <b>2.66B</b> cache reads,
+      <b>$6.48</b> recorded API cost. Many runs used free or preview models, so treat the cost as a lower bound.
+    </p>
+  </header>
+
+  <section class="aiwork-section" id="capabilities">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">Capabilities</p>
+      <h2>What this work demonstrates</h2>
+      <p>Six things that show up in the cases below, not just in a skills list.</p>
+    </div>
+
+    <div class="aiwork-grid aiwork-grid--3">
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">01</span>
+        <h3>Plan before code</h3>
+        <p>I restore the context, write acceptance criteria, split the work into milestones and get the plan approved before implementation.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">02</span>
+        <h3>Full-stack delivery</h3>
+        <p>Node.js, WebSocket, SQLite, Cloudflare Workers and static frontends — from room logic and auth to the deploy.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">03</span>
+        <h3>Architecture and migrations</h3>
+        <p>State versioning, reconnect, turn hand-off, Strangler Fig migrations and backward-compatible contracts.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">04</span>
+        <h3>Quality gates</h3>
+        <p>763 automated tests and 192 E2E scenarios. Regressions and smoke checks run before a commit, not after a bug report.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">05</span>
+        <h3>Security and infrastructure</h3>
+        <p>OAuth, HttpOnly cookies, Caddy forward_auth, secret rotation, ACL, Windows services and repeatable scripts.</p>
+      </article>
+      <article class="aiwork-skill">
+        <span class="aiwork-skill-num">06</span>
+        <h3>Docs and agent workflow</h3>
+        <p>AGENTS.md, short commands, synced documentation and context that survives between work sessions.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="aiwork-section" id="cases">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">Selected work</p>
+      <h2>Six projects, one workflow</h2>
+      <p>Each card: the task, what shipped, the stack and the evidence.</p>
+    </div>
+
+    <article id="case-board-games" class="aiwork-case aiwork-case--featured">
+      <div class="aiwork-case-media">
+        <img src="/static/img/aiwork/board-games.jpg" width="1200" height="750" alt="Board Games Online lobby with a room code field and a grid of games" loading="lazy" decoding="async">
+      </div>
+      <div class="aiwork-case-body">
+        <p class="aiwork-case-kicker">Full-stack · 14 games · live</p>
+        <h3>Board Games Online</h3>
+        <p class="aiwork-case-lead">
+          A real-time tabletop platform: lobby, rooms, bots, clocks, analytics, PWA and a mobile interface.
+          From the first commit to v1.12.1 in 13 days.
+        </p>
+        <ul class="aiwork-points">
+          <li>14 games, from tic-tac-toe and chess to Durak, Domino and Intercept.</li>
+          <li>Room core with state versioning, reconnect and turn hand-off; the server is the source of truth.</li>
+          <li>SQLite analytics with <code>account_id</code>, reports, a bug-report flow and 192 E2E scenarios.</li>
+        </ul>
+        <ul class="aiwork-chips">
+          <li>Node.js</li><li>WebSocket</li><li>SQLite</li><li>Cloudflare Workers</li><li>Playwright</li>
+        </ul>
+        <div class="aiwork-case-foot">
+          <span class="aiwork-result">68 releases · 686 tests + 192 E2E</span>
+          <a class="aiwork-link" href="https://board-games-online.testersoulja.space/" target="_blank" rel="noopener">Live site ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="aiwork-grid aiwork-grid--2">
+      <article id="case-auth" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/auth.jpg" width="1200" height="750" alt="Unified login page with Yandex and Google buttons" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">OAuth · security · infrastructure</p>
+          <h3>Unified auth service</h3>
+          <p class="aiwork-case-lead">One login for the hub and the games: Yandex and Google, an HttpOnly cookie and Caddy forward_auth.</p>
+          <ul class="aiwork-points">
+            <li>OAuth 2.0 with double-submit state and an HMAC-signed cookie.</li>
+            <li><code>/api/verify</code> for Caddy: user headers without duplicating auth logic in every app.</li>
+            <li>Secret rotation, ACL, a log-leak fix and no internal IDs on the login page.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>Node.js</li><li>OAuth 2.0</li><li>HMAC</li><li>Caddy</li><li>NSSM</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">68 tests · v0.2.0 · 2 providers</span>
+            <a class="aiwork-link" href="https://auth.testersoulja.space/" target="_blank" rel="noopener">Live page ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-site" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/site.jpg" width="1200" height="750" alt="Portfolio site header with pixel-art background and EN/RU switcher" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">Frontend · i18n · no build step</p>
+          <h3>Bilingual portfolio</h3>
+          <p class="aiwork-case-lead">A static personal site rebuilt without a framework: EN/RU, a custom lightbox and a blog filter.</p>
+          <ul class="aiwork-points">
+            <li>Full EN/RU translation with a switcher that keeps the current section and scroll position.</li>
+            <li>Custom lightbox instead of GLightbox, a CSS/JS filter instead of Isotope, one SVG icon sprite.</li>
+            <li>Lazy images, keyboard navigation, canonical, hreflang and Open Graph metadata.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">2 languages · 0 dependencies</span>
+            <a class="aiwork-link" href="https://testsoulja.github.io/" target="_blank" rel="noopener">Live site ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-visual" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/visual-lab.jpg" width="1200" height="750" alt="Visual Lab page with five interactive demos" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">Canvas · visualizations · GitHub Pages</p>
+          <h3>Visual Lab</h3>
+          <p class="aiwork-case-lead">Five interactive experiments in one page: Langton's ant, a math surface, Collatz, a fractal turtle and a slot simulator.</p>
+          <ul class="aiwork-points">
+            <li>Everything is computed on Canvas 2D — no libraries, no build.</li>
+            <li>One page with navigation, responsive layout and reduced-motion support.</li>
+            <li>Old scattered scripts collected into a single published project.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>Canvas 2D</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">5 demos · 1 page · 0 dependencies</span>
+            <a class="aiwork-link" href="https://testsoulja.github.io/visual-lab/" target="_blank" rel="noopener">Live site ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-kat" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/kat-hair.jpg" width="1200" height="750" alt="Mobile demo of the $kat_hair Telegram booking bot" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">Serverless · webhooks · Telegram</p>
+          <h3>$kat_hair booking bot</h3>
+          <p class="aiwork-case-lead">A consultant bot for a hair-color studio: a format quiz, prices, portfolio and a request forwarded to the admin.</p>
+          <ul class="aiwork-points">
+            <li>Cloudflare Worker with webhook secret validation and 24-hour state in KV.</li>
+            <li>Five-step flow, photo intake and a request delivered to Telegram.</li>
+            <li>Mobile demo and a GitHub-based deploy with no server to maintain.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>Cloudflare Workers</li><li>KV</li><li>Telegram Bot API</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">24h TTL · $0 hosting</span>
+            <span class="aiwork-link aiwork-link--muted">Demo on request</span>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-media" class="aiwork-case aiwork-case--wide">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/mediaworkers.jpg" width="1200" height="750" alt="MediaWorkers CLI with a list of commands" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">Python · CLI · refactoring</p>
+          <h3>MediaWorkers toolkit</h3>
+          <p class="aiwork-case-lead">A set of photo, PDF and video utilities rebuilt as one tested Python package with a single CLI.</p>
+          <ul class="aiwork-points">
+            <li>12 commands: resize, pdf2png, rename, dedupe, copy-names, compress, merge and more.</li>
+            <li>Modules for images, files, video and downloaders plus a shared output layer.</li>
+            <li>Dry-run for destructive operations and readable help.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>Python</li><li>Pillow</li><li>moviepy</li><li>OpenCV</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">12 commands · 9 tests</span>
+            <a class="aiwork-link" href="https://github.com/TestSoulja/MediaWorkers" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="aiwork-section" id="more">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">More portfolio</p>
+      <h2>Other work on this site</h2>
+      <p>Longer-standing projects with their own detailed pages.</p>
+    </div>
+
+    <div class="aiwork-more">
+      <a class="aiwork-more-card" href="/portfolio/PersonalProjects/">
+        <span class="aiwork-more-icon"><svg class="icon-svg" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-joystick"></use></svg></span>
+        <h3>Personal Projects</h3>
+        <p>Concepts of my projects that are currently in development.</p>
+      </a>
+      <a class="aiwork-more-card" href="/portfolio/SocialCasino/">
+        <span class="aiwork-more-icon"><svg class="icon-svg" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-piggy-bank"></use></svg></span>
+        <h3>Social Casino</h3>
+        <p>Social casino games — a commercial project I took part in.</p>
+      </a>
+      <a class="aiwork-more-card" href="/portfolio/TelegramBots/">
+        <span class="aiwork-more-icon"><svg class="icon-svg" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-robot"></use></svg></span>
+        <h3>Telegram Bots</h3>
+        <p>Telegram bots in Python, built for personal use or on request.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="aiwork-section" id="process">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">Process</p>
+      <h2>How the work gets done</h2>
+      <p>A loop that keeps speed without giving up control of the result.</p>
+    </div>
+
+    <ol class="aiwork-steps">
+      <li><h3>Context</h3><p>Read AGENTS.md, docs and code; restore the current state before touching anything.</p></li>
+      <li><h3>Plan</h3><p>Acceptance criteria, steps and risks. No production code before the plan is approved.</p></li>
+      <li><h3>Approve</h3><p>The plan is confirmed or corrected; open questions are answered in one pass.</p></li>
+      <li><h3>Build</h3><p>Small changes, one milestone at a time, with the server as the source of truth.</p></li>
+      <li><h3>Verify</h3><p>Unit tests, E2E, smoke checks and a look at the real page — before the commit.</p></li>
+      <li><h3>Release</h3><p>Commit, tag, deploy, then sync the documentation so the next session starts clean.</p></li>
+    </ol>
+
+    <div class="aiwork-note">
+      <h2>Short commands, long context</h2>
+      <p>
+        The workflow uses short commands such as <code>0План0</code> (plan), <code>0Коммит0</code> (commit),
+        <code>0Деплой0</code> (deploy) and <code>0Синк доков0</code> (sync docs). The detail lives in the
+        repository, not in a chat message: plans, rules, deploy steps and history are written down.
+      </p>
+      <p>
+        That is the part that makes AI useful on real projects: not a longer prompt, but a documented loop
+        that a new session can pick up without starting from zero.
+      </p>
+    </div>
+  </section>
+
+  <section class="aiwork-section" id="transparency">
+    <div class="aiwork-section-head">
+      <p class="aiwork-kicker">Transparency</p>
+      <h2>How to read this page</h2>
+    </div>
+    <div class="aiwork-note">
+      <p><strong>AI is the execution layer, not the author.</strong> I set the priorities, make the architecture decisions and accept the result.</p>
+      <p><strong>Every number has a source:</strong> git history, a test run or a live page. Private repositories are described without links; demos are available on request.</p>
+      <p><strong>The cost is a lower bound.</strong> $6.48 is what the local OpenCode history recorded; many runs used free or preview models.</p>
+      <p><strong>No secrets, tokens or personal data</strong> from the logs and screenshots are published here.</p>
+    </div>
+  </section>
+
+  <footer class="aiwork-footer">
+    <span>Sergei Ekker · Game designer and Python developer</span>
+    <div class="aiwork-footer-links">
+      <a href="https://t.me/TerTro" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://github.com/TestSoulja" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:testersoulja@gmail.com">Email</a>
+      <a href="/#portfolio">Portfolio</a>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
