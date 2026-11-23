@@ -46,8 +46,8 @@
 
 ```powershell
 $chrome = "C:\Program Files\Google\Chrome\Application\chrome.exe"
-$src = "C:\VS\Test\tete\preview-site\_notes\resume-src"
-$out = "C:\VS\Test\tete\preview-site\static\pdf"
+$src = "C:\VS\TestSoulja.github.io\_notes\resume-src"
+$out = "C:\VS\TestSoulja.github.io\static\pdf"
 foreach ($l in @("en", "ru")) {
   & $chrome --headless=new --disable-gpu --no-first-run --no-pdf-header-footer `
     --user-data-dir="$env:TEMP\chrome-resume-$l" `
