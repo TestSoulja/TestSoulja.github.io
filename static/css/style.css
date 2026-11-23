@@ -440,6 +440,42 @@ section .container {
 }
 .about-me .content p:last-child { margin-bottom: 0; }
 
+.resume-lead {
+  margin-bottom: 18px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #ddd;
+}
+.resume-facts { margin: 0 0 22px; }
+.resume-facts li { align-items: flex-start; margin-bottom: 12px; color: #ddd; }
+.resume-facts li .icon { margin-top: 5px; margin-right: 10px; color: #1e90ff; }
+.resume-facts li span { line-height: 1.6; }
+.resume-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.resume-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .3px;
+  color: #eee;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, .25);
+  border-radius: 4px;
+  transition: .25s;
+}
+.resume-btn:hover { color: #fff; border-color: #1e90ff; background: rgba(30, 144, 255, .12); }
+.resume-btn--primary { color: #fff; background: #1e90ff; border-color: #1e90ff; }
+.resume-btn--primary:hover { color: #fff; background: #1877d2; border-color: #1877d2; }
+
+/* ---------- Experience ---------- */
+.experience .wrapper { margin-bottom: 4px; }
+.exp-points { margin: 0 0 8px; padding-left: 20px; color: #ccc; }
+.exp-points li { margin-bottom: 8px; line-height: 1.65; }
+.exp-points li:last-child { margin-bottom: 0; }
+.exp-points a { color: #1e90ff; }
+.exp-points a:hover { text-decoration: underline; }
+
 /* ---------- Education ---------- */
 .education .content h3 {
   font-size: 26px;
@@ -447,8 +483,14 @@ section .container {
   color: #1e90ff;
 }
 .wrapper { column-count: 2; }
+.wrapper .when { text-align: right; }
 .line { border-bottom: 1px solid #1e90ff; }
 .edu-gap { height: 1rem; }
+
+@media (max-width: 767.98px) {
+  .wrapper { column-count: 1; }
+  .wrapper .when { margin-top: 2px; text-align: left; font-size: 13px; color: #9aa3ad; }
+}
 
 /* ---------- Skills ---------- */
 .skills .progress {

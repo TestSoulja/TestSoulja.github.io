@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400&amp;family=Poppins:wght@400;500;600;700&amp;family=Raleway:wght@400;600;700&amp;display=swap">
   <link rel="preload" as="image" href="/static/img/bg.jpg">
-  <link rel="stylesheet" href="/static/css/style.css?v=3">
+  <link rel="stylesheet" href="/static/css/style.css?v=4">
   <script src="/static/js/main.js?v=2" defer></script>
 </head>
 <body>
@@ -85,11 +85,49 @@
           <img src="/static/img/me.jpg" class="img-fluid" width="375" height="500" alt="Sergei Ekker" loading="lazy" decoding="async">
         </div>
         <div class="col-lg-8 pt-4 pt-lg-0 content">
-          <h3>Game designer</h3>
-          <p class="fst-italic">I love games and everything to do with them. I am also interested in innovations in technology.</p>
-          <p>You can also check out my <a href="/static/pdf/SergeiEkker_en.pdf">resume</a> in a more formal way.</p>
+          <h3>Game designer · Python developer</h3>
+          <p class="resume-lead">Game design in a social casino, then six independent projects with live URLs, tests and releases. I set the tasks, chose the architecture and reviewed the result; most of the code was written with AI.</p>
+          <ul class="resume-facts">
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-controller"></use></svg><span><strong>Experience:</strong> KamaGames, 2021–2023; independent projects since 2023.</span></li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-file-code-line"></use></svg><span><strong>Stack:</strong> Python, Node.js, WebSocket, SQLite, Playwright, Git.</span></li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-diagram-3"></use></svg><span><strong>Focus:</strong> game design, balance and events, full-stack web, testing.</span></li>
+          </ul>
+          <div class="resume-actions">
+            <a class="resume-btn resume-btn--primary" href="/static/pdf/SergeiEkker_en.pdf">Resume (PDF)</a>
+            <a class="resume-btn" href="/portfolio/AIWork/">Case book</a>
+            <a class="resume-btn" href="https://github.com/TestSoulja" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
       </div>
+    </div>
+
+    <div class="experience container">
+      <div class="section-title">
+        <h2>Experience</h2>
+      </div>
+
+      <div class="wrapper">
+        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>KamaGames</b> — game designer</div>
+        <div class="when">Moscow · 12.2021–05.2023</div>
+      </div>
+      <ul class="exp-points">
+        <li>Game mechanics and balance: in-game events, the season pass purchase window, a gift for a friend, the loyalty program.</li>
+        <li>Design documentation, event configs and analysis of launch results; worked with the team on the correctness of the implemented features.</li>
+        <li>Balance calculations automated in Python.</li>
+      </ul>
+      <div class="edu-gap"></div>
+      <div class="line"></div>
+      <div class="edu-gap"></div>
+
+      <div class="wrapper">
+        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>Independent projects</b> — design and development</div>
+        <div class="when">2023–2026</div>
+      </div>
+      <ul class="exp-points">
+        <li>Board Games Online: 14 turn-based games, lobby, rooms, bots, clocks, PWA and a mobile interface; live, 686 tests and 192 E2E scenarios.</li>
+        <li>Auth service, Visual Lab visualizations, the MediaWorkers Python toolkit, a Telegram booking bot and this bilingual site.</li>
+        <li>AI-assisted workflow with plans, reviews and releases written down in the repo — <a href="/portfolio/AIWork/">six cases with checks</a>.</li>
+      </ul>
     </div>
 
     <div class="education container">
@@ -99,11 +137,11 @@
 
       <div class="wrapper">
         <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>STATE BUDGETARY SCHOOL NO. 1929</b></div>
-        <div style="text-align: right;">Moscow</div>
+        <div class="when">Moscow</div>
       </div>
       <div class="wrapper">
         <div>Secondary professional</div>
-        <div style="text-align: right;">2004-2015</div>
+        <div class="when">2004-2015</div>
       </div>
       <div class="edu-gap"></div>
       <div class="line"></div>
@@ -111,11 +149,11 @@
 
       <div class="wrapper">
         <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>MBL at I.M. Sechenov Moscow State Medical University</b></div>
-        <div style="text-align: right;">Moscow</div>
+        <div class="when">Moscow</div>
       </div>
       <div class="wrapper">
         <div>Additional education</div>
-        <div style="text-align: right;">2013-2014</div>
+        <div class="when">2013-2014</div>
       </div>
       <div class="edu-gap"></div>
       <div class="line"></div>
@@ -123,11 +161,11 @@
 
       <div class="wrapper">
         <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>S. G. Stroganov Russian State University of Arts and Crafts</b></div>
-        <div style="text-align: right;">Moscow</div>
+        <div class="when">Moscow</div>
       </div>
       <div class="wrapper">
         <div>Additional education</div>
-        <div style="text-align: right;">2014-2015</div>
+        <div class="when">2014-2015</div>
       </div>
       <div class="edu-gap"></div>
       <div class="line"></div>
@@ -135,11 +173,11 @@
 
       <div class="wrapper">
         <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>National Research University Higher School of Economics</b></div>
-        <div style="text-align: right;">Moscow</div>
+        <div class="when">Moscow</div>
       </div>
       <div class="wrapper">
         <div>Bachelor's degree (Design, Media, Communications)</div>
-        <div style="text-align: right;">2015-2019</div>
+        <div class="when">2015-2019</div>
       </div>
     </div>
 
@@ -151,11 +189,14 @@
       <h3>Languages</h3>
       <p>Native Russian, English B1</p>
 
-      <h3>Developer Tools</h3>
-      <p>Autodesk 3ds Max, Atlassian Jira, Atlassian Confluence, Unity, Adobe Photoshop, Visual Studio Code, Google Docs, Google Sheets, Excel</p>
+      <h3>Programming</h3>
+      <p>Python, JavaScript, Node.js, SQL (SQLite, MS SQL), Java, C#</p>
 
-      <h3>Working with</h3>
-      <p>Python, Git, Java, C#, MS SQL, json</p>
+      <h3>Tools</h3>
+      <p>Git, Playwright, Cloudflare Workers, Caddy, GitHub Pages, Autodesk 3ds Max, Unity, Adobe Photoshop, Visual Studio Code, Atlassian Jira, Atlassian Confluence</p>
+
+      <h3>Game design</h3>
+      <p>Mechanics and balance, in-game events, design documentation, launch analysis</p>
 
       <h3>Soft Skills</h3>
       <p>Communication skills, ability to work in a team, out-of-the-box creative thinking, empathy, personal effectiveness</p>

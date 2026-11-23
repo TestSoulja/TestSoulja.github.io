@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400&amp;family=Poppins:wght@400;500;600;700&amp;family=Raleway:wght@400;600;700&amp;display=swap">
   <link rel="preload" as="image" href="/static/img/bg.jpg">
-  <link rel="stylesheet" href="/static/css/style.css?v=3">
+  <link rel="stylesheet" href="/static/css/style.css?v=4">
   <script src="/static/js/main.js?v=2" defer></script>
 </head>
 <body>
@@ -85,11 +85,49 @@
           <img src="/static/img/me.jpg" class="img-fluid" width="375" height="500" alt="Сергей Эккер" loading="lazy" decoding="async">
         </div>
         <div class="col-lg-8 pt-4 pt-lg-0 content">
-          <h3>Гейм-дизайнер</h3>
-          <p class="fst-italic">Я люблю игры и всё, что с ними связано. Также мне интересны инновации в технологиях.</p>
-          <p>Также вы можете посмотреть моё <a href="/static/pdf/SergeiEkker_en.pdf">резюме</a> в более формальном виде (PDF, на английском).</p>
+          <h3>Гейм-дизайнер · Python-разработчик</h3>
+          <p class="resume-lead">Гейм-дизайн в социальном казино, затем шесть самостоятельных проектов с живыми адресами, тестами и релизами. Задачи, архитектуру и приёмку результата я брал на себя; большую часть кода написал ИИ.</p>
+          <ul class="resume-facts">
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-controller"></use></svg><span><strong>Опыт:</strong> KamaGames, 2021–2023; самостоятельные проекты с 2023 года.</span></li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-file-code-line"></use></svg><span><strong>Стек:</strong> Python, Node.js, WebSocket, SQLite, Playwright, Git.</span></li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-diagram-3"></use></svg><span><strong>Фокус:</strong> гейм-дизайн, баланс и ивенты, full-stack веб, тестирование.</span></li>
+          </ul>
+          <div class="resume-actions">
+            <a class="resume-btn resume-btn--primary" href="/static/pdf/SergeiEkker_ru.pdf">Резюме (PDF)</a>
+            <a class="resume-btn" href="/ru/portfolio/AIWork/">Кейсы</a>
+            <a class="resume-btn" href="https://github.com/TestSoulja" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
       </div>
+    </div>
+
+    <div class="experience container">
+      <div class="section-title">
+        <h2>Опыт работы</h2>
+      </div>
+
+      <div class="wrapper">
+        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>KamaGames</b> — гейм-дизайнер</div>
+        <div class="when">Москва · 12.2021–05.2023</div>
+      </div>
+      <ul class="exp-points">
+        <li>Механики и баланс: ивенты, окно покупки сезонного пропуска, подарок другу, программа лояльности.</li>
+        <li>Дизайн-документация, конфиги ивентов и анализ результатов запуска; работа с командой и проверка реализованного.</li>
+        <li>Расчёты баланса автоматизированы на Python.</li>
+      </ul>
+      <div class="edu-gap"></div>
+      <div class="line"></div>
+      <div class="edu-gap"></div>
+
+      <div class="wrapper">
+        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>Самостоятельные проекты</b> — дизайн и разработка</div>
+        <div class="when">2023–2026</div>
+      </div>
+      <ul class="exp-points">
+        <li>«Настольные игры онлайн»: 14 игр с ходами по очереди, лобби, комнаты, боты, часы, PWA и мобильный интерфейс; проект в проде, 686 тестов и 192 E2E-сценария.</li>
+        <li>Сервис авторизации, визуализации Visual Lab, Python-тулкит MediaWorkers, Telegram-бот записи и этот двуязычный сайт.</li>
+        <li>Процесс с ИИ: планы, ревью и релизы записаны в репозитории — <a href="/ru/portfolio/AIWork/">шесть кейсов с проверками</a>.</li>
+      </ul>
     </div>
 
     <div class="education container">
@@ -99,11 +137,11 @@
 
       <div class="wrapper">
         <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>ГБОУ Школа № 1929</b></div>
-        <div style="text-align: right;">Москва</div>
+        <div class="when">Москва</div>
       </div>
       <div class="wrapper">
         <div>Среднее профессиональное</div>
-        <div style="text-align: right;">2004-2015</div>
+        <div class="when">2004-2015</div>
       </div>
       <div class="edu-gap"></div>
       <div class="line"></div>
@@ -111,11 +149,11 @@
 
       <div class="wrapper">
         <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>МБЛ при Первом МГМУ им. И.М. Сеченова</b></div>
-        <div style="text-align: right;">Москва</div>
+        <div class="when">Москва</div>
       </div>
       <div class="wrapper">
         <div>Дополнительное образование</div>
-        <div style="text-align: right;">2013-2014</div>
+        <div class="when">2013-2014</div>
       </div>
       <div class="edu-gap"></div>
       <div class="line"></div>
@@ -123,11 +161,11 @@
 
       <div class="wrapper">
         <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>РГХПУ им. С.Г. Строганова</b></div>
-        <div style="text-align: right;">Москва</div>
+        <div class="when">Москва</div>
       </div>
       <div class="wrapper">
         <div>Дополнительное образование</div>
-        <div style="text-align: right;">2014-2015</div>
+        <div class="when">2014-2015</div>
       </div>
       <div class="edu-gap"></div>
       <div class="line"></div>
@@ -135,11 +173,11 @@
 
       <div class="wrapper">
         <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>НИУ ВШЭ (Высшая школа экономики)</b></div>
-        <div style="text-align: right;">Москва</div>
+        <div class="when">Москва</div>
       </div>
       <div class="wrapper">
         <div>Бакалавриат (Дизайн, медиа, коммуникации)</div>
-        <div style="text-align: right;">2015-2019</div>
+        <div class="when">2015-2019</div>
       </div>
     </div>
 
@@ -151,11 +189,14 @@
       <h3>Языки</h3>
       <p>Родной русский, английский B1</p>
 
-      <h3>Инструменты разработчика</h3>
-      <p>Autodesk 3ds Max, Atlassian Jira, Atlassian Confluence, Unity, Adobe Photoshop, Visual Studio Code, Google Docs, Google Sheets, Excel</p>
+      <h3>Программирование</h3>
+      <p>Python, JavaScript, Node.js, SQL (SQLite, MS SQL), Java, C#</p>
 
-      <h3>Работаю с</h3>
-      <p>Python, Git, Java, C#, MS SQL, json</p>
+      <h3>Инструменты</h3>
+      <p>Git, Playwright, Cloudflare Workers, Caddy, GitHub Pages, Autodesk 3ds Max, Unity, Adobe Photoshop, Visual Studio Code, Atlassian Jira, Atlassian Confluence</p>
+
+      <h3>Гейм-дизайн</h3>
+      <p>Механики и баланс, ивенты, дизайн-документация, анализ запусков</p>
 
       <h3>Гибкие навыки</h3>
       <p>Коммуникабельность, умение работать в команде, нестандартное творческое мышление, эмпатия, личная эффективность</p>
