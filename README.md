@@ -69,5 +69,5 @@ There is no staging copy: what is pushed is what is live.
 a check and a live link. Case covers are real screenshots of the running apps, mounted
 on the app's own palette; the data on them is synthetic.
 
-Numbers currently on the page: 22 active days, 2,770 prompts, 154 tagged releases,
-1,145 automated tests, 208 E2E scenarios, 0 runtime dependencies in the two browser apps.
+Numbers currently on the page: 22 active days, 2,770 prompts, 155 tagged releases,
+1,146 automated tests, 208 E2E scenarios.
