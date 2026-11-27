@@ -1149,7 +1149,7 @@ body.aiwork-page::before {
 
 .aiwork-metrics {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
   margin: 0;
   padding: 0;
@@ -1179,13 +1179,6 @@ body.aiwork-page::before {
   color: #7f8ba3;
 }
 
-.aiwork-scale {
-  margin: 12px 2px 0;
-  color: #7f8ba3;
-  font-size: .78rem;
-  line-height: 1.55;
-}
-.aiwork-scale b { color: #c7d0de; font-weight: 600; }
 .aiwork-points code {
   padding: 1px 5px;
   border-radius: 4px;
@@ -1477,7 +1470,7 @@ body.aiwork-page::before {
 }
 
 @media (max-width: 991px) {
-  .aiwork-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .aiwork-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .aiwork-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .aiwork-case--featured { grid-template-columns: 1fr; }
   .aiwork-case--featured .aiwork-case-media img { aspect-ratio: 16 / 10; }
