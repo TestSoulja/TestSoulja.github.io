@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects built with AI — Sergei Ekker</title>
-  <meta name="description" content="Six projects built with AI: a board-games platform, an auth service, a bilingual portfolio, visualizations, a Telegram bot and a Python toolkit.">
+  <meta name="description" content="Eight projects built with AI: a board-games platform, an auth service, a bilingual portfolio, visualizations, a Telegram bot, a Python toolkit, a password vault and an offline PWA for hard moments.">
   <meta name="author" content="Sergei Ekker">
   <meta name="theme-color" content="#040404">
   <link rel="canonical" href="https://testsoulja.github.io/portfolio/AIWork/">
@@ -16,7 +16,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:title" content="Projects built with AI — Sergei Ekker">
-  <meta property="og:description" content="Six projects built with AI: live pages, tests and releases. 1,074 requests, 763 tests, 192 E2E scenarios.">
+  <meta property="og:description" content="Eight projects built with AI: live pages, tests and releases. 2,770 prompts, 1,145 tests, 208 E2E scenarios.">
   <meta property="og:image" content="https://testsoulja.github.io/static/img/aiwork/og.jpg">
   <meta property="og:url" content="https://testsoulja.github.io/portfolio/AIWork/">
 
@@ -42,9 +42,9 @@
     <div class="aiwork-hero-top">
       <div class="aiwork-hero-copy">
         <p class="aiwork-eyebrow">AI-assisted development · November 2026</p>
-        <h1>Six projects<br><span>and how they were built</span></h1>
+        <h1>Eight projects<br><span>and how they were built</span></h1>
         <p class="aiwork-lead">
-          Six working projects: live URLs, tests and releases. Each card below has the task,
+          Eight working projects: live URLs, tests and releases. Each card below has the task,
           what got built, the stack and a check. I set the tasks, chose the architecture and
           reviewed the result; most of the code was written with AI.
         </p>
@@ -62,22 +62,24 @@
           <li><a href="#case-site"><span>03</span>Portfolio site<em>Live</em></a></li>
           <li><a href="#case-visual"><span>04</span>Visual Lab<em>Live</em></a></li>
           <li><a href="#case-kat"><span>05</span>$kat_hair bot<em>Private</em></a></li>
-          <li><a href="#case-media"><span>06</span>MediaWorkers<em>Repo</em></a></li>
+          <li><a href="#case-kluchiki"><span>06</span>Kluchiki<em>Live</em></a></li>
+          <li><a href="#case-opora"><span>07</span>Опора<em>Live</em></a></li>
+          <li><a href="#case-media"><span>08</span>MediaWorkers<em>Repo</em></a></li>
         </ol>
       </nav>
     </div>
 
     <ul class="aiwork-metrics" aria-label="Workload at a glance">
-      <li><b>18</b><span>active days</span></li>
-      <li><b>6</b><span>projects</span></li>
-      <li><b>1,074</b><span>requests</span></li>
-      <li><b>68</b><span>tagged releases</span></li>
-      <li><b>763</b><span>automated tests</span></li>
-      <li><b>192</b><span>E2E scenarios</span></li>
+      <li><b>22</b><span>active days</span></li>
+      <li><b>8</b><span>projects</span></li>
+      <li><b>2,770</b><span>prompts</span></li>
+      <li><b>154</b><span>tagged releases</span></li>
+      <li><b>1,145</b><span>automated tests</span></li>
+      <li><b>208</b><span>E2E scenarios</span></li>
     </ul>
     <p class="aiwork-scale">
-      Also in the log: <b>37.6M</b> input and <b>5.8M</b> output tokens, <b>2.66B</b> cache reads,
-      <b>$6.48</b> recorded API cost. Many runs used free or preview models, so treat the cost as a lower bound.
+      Also in the log: <b>79.2M</b> input and <b>19.0M</b> output tokens, <b>6.48B</b> cache reads,
+      <b>$40.19</b> recorded API cost. Many runs used free or preview models, so treat the cost as a lower bound.
     </p>
   </header>
 
@@ -107,7 +109,7 @@
       <article class="aiwork-skill">
         <span class="aiwork-skill-num">04</span>
         <h3>Testing</h3>
-        <p>763 automated tests and 192 E2E scenarios; checks run before a commit.</p>
+        <p>1,145 automated tests and 208 E2E scenarios; checks run before a commit.</p>
       </article>
       <article class="aiwork-skill">
         <span class="aiwork-skill-num">05</span>
@@ -125,7 +127,7 @@
   <section class="aiwork-section" id="cases">
     <div class="aiwork-section-head">
       <p class="aiwork-kicker">Selected work</p>
-      <h2>Six projects</h2>
+      <h2>Eight projects</h2>
       <p>Task, what got built, the stack, a check and a link.</p>
     </div>
 
@@ -138,18 +140,18 @@
         <h3>Board Games Online</h3>
         <p class="aiwork-case-lead">
           A turn-based tabletop platform: lobby, rooms, bots, clocks, analytics, PWA and a mobile interface.
-          The current release is v1.12.1.
+          The current release is v1.13.8.
         </p>
         <ul class="aiwork-points">
           <li>14 games, from tic-tac-toe and chess to Durak, Domino and Intercept.</li>
           <li>Room core with state versioning, reconnect and turn hand-off; the server is the source of truth.</li>
-          <li>SQLite analytics with <code>account_id</code>, reports, a bug-report flow and 192 E2E scenarios.</li>
+          <li>SQLite analytics with <code>account_id</code>, reports, a bug-report flow and 208 E2E scenarios.</li>
         </ul>
         <ul class="aiwork-chips">
           <li>Node.js</li><li>WebSocket</li><li>SQLite</li><li>Cloudflare Workers</li><li>Playwright</li>
         </ul>
         <div class="aiwork-case-foot">
-          <span class="aiwork-result">68 releases · 686 tests + 192 E2E</span>
+          <span class="aiwork-result">105 releases · 770 tests + 208 E2E</span>
           <a class="aiwork-link" href="https://board-games-online.testersoulja.space/" target="_blank" rel="noopener">Live site ↗</a>
         </div>
       </div>
@@ -236,6 +238,48 @@
           <div class="aiwork-case-foot">
             <span class="aiwork-result">24h TTL · $0 hosting</span>
             <span class="aiwork-link aiwork-link--muted">Demo on request</span>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-kluchiki" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/kluchiki.jpg" width="1200" height="750" alt="Kluchiki first run, the list with two sample records and one entry with masked passwords" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">WebCrypto · offline · no dependencies</p>
+          <h3>Kluchiki</h3>
+          <p class="aiwork-case-lead">A password vault that runs from a static page: an encrypted file on the device, no account and no server.</p>
+          <ul class="aiwork-points">
+            <li>PBKDF2-HMAC-SHA256 with 600,000 iterations and AES-256-GCM from WebCrypto — no third-party crypto code and no WASM.</li>
+            <li>Four ways in: master password, key file, a 32-character recovery code and a passkey. The encrypted body carries the list of slots, so a removed recovery slot is reported on unlock instead of passing silently.</li>
+            <li>CSV import with column mapping and a preview, and an export that asks for a separate confirmation because the file is not encrypted. The page ships with <code>connect-src 'none'</code>, so it cannot call out at all.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>JavaScript</li><li>WebCrypto</li><li>IndexedDB</li><li>Service Worker</li><li>GitHub Pages</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">6 releases · 138 tests · 0 dependencies</span>
+            <a class="aiwork-link" href="https://kluchiki.testersoulja.space/" target="_blank" rel="noopener">Live site ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-opora" class="aiwork-case">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/opora.jpg" width="1200" height="750" alt="Опора breathing screen, the home screen with three first steps and the diary tab" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">PWA · offline · no dependencies</p>
+          <h3>Опора</h3>
+          <p class="aiwork-case-lead">A pocket diary and a set of short techniques for hard moments: what to do in the next five minutes, written for one reader at a time.</p>
+          <ul class="aiwork-points">
+            <li>Crisis card and contacts one tap away — 112, the MChS line — next to the line that the app is not therapy and does not replace a specialist.</li>
+            <li>Techniques, a diary and phrases for people close to you, stored in IndexedDB and kept offline by a service worker.</li>
+            <li>No network: the live <code>app.js</code> has no <code>fetch</code>, <code>XMLHttpRequest</code> or <code>sendBeacon</code>, and a test in the repository keeps it that way.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>JavaScript</li><li>PWA</li><li>Service Worker</li><li>IndexedDB</li><li>GitHub Pages</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">25 releases · 160 tests · 0 dependencies</span>
+            <a class="aiwork-link" href="https://testsoulja.github.io/prl-helper/" target="_blank" rel="noopener">Live site ↗</a>
           </div>
         </div>
       </article>

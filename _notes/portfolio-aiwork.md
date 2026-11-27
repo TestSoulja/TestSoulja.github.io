@@ -10,8 +10,8 @@
 - RU: `/ru/portfolio/AIWork/`
 - Панель-тизер со ссылкой на кейс-бук в секции «Портфолио» на главной: `index.html`, `ru/index.html`.
 
-На странице: hero + «Case book» (оглавление), 6 компетенций, 6 кейсов
-(широкая карточка + 4 обычных + широкая MediaWorkers), блок «Остальное портфолио»,
+На странице: hero + «Case book» (оглавление), 6 компетенций, 8 кейсов
+(широкая карточка + 6 обычных + широкая MediaWorkers), блок «Остальное портфолио»,
 процесс, «как читать страницу», футер.
 
 ## Файлы
@@ -29,7 +29,7 @@
 
 `#capabilities`, `#cases`, `#more`, `#process`, `#transparency`;
 карточки: `#case-board-games`, `#case-auth`, `#case-site`, `#case-visual`,
-`#case-kat`, `#case-media`.
+`#case-kat`, `#case-kluchiki`, `#case-opora`, `#case-media`.
 
 ## Как добавить кейс
 
@@ -40,7 +40,7 @@
 4. RU: то же самое в `ru/portfolio/AIWork/index.html`, тексты перевести, не копировать английский.
 5. Добавить строку в `<nav class="aiwork-index">` (EN + RU), перенумеровать.
 6. Обновить счётчики: `<li><b>6</b><span>projects</span></li>`, заголовок
-   «Six projects, one workflow», `meta description`, `og:description`, тизер на главной.
+   «Six projects», `meta description`, `og:description`, тизер на главной.
 7. Проверить на 390 / 768 / 1024 / 1440 px.
 
 Шаблон карточки:
@@ -75,15 +75,50 @@
 
 ## Откуда берутся цифры
 
-- 18 дней, 1074 запроса, 37.6M / 5.8M токенов, $6.48 — локальная история OpenCode
-  (сессии с 6 по 23 ноября 2026). Стоимость — нижняя оценка: часть запусков была на бесплатных моделях.
-- 763 теста = 686 (`board-games-online`) + 68 (`auth`) + 9 (`MediaWorkers`).
-- 192 E2E — `board-games-online` (Playwright).
-- 68 релизов — количество тегов в `board-games-online` (`git tag | measure`).
+Правило: каждая цифра в полосе `.aiwork-metrics` воспроизводится командой ниже.
+Если цифра изменилась — менять её в полосе, в футере карточки, в тезисе на главной
+и в `<title>`/`meta`/`og:description`.
+
+- **22 дня работы** — локальная база OpenCode (`~/.local/share/opencode/opencode.db`),
+  таблица `session_message`: разные даты по UTC с хотя бы одним сообщением,
+  окно 6–27 ноября 2026. В окне 6–23 ноября было 18 дней — цифра в старом тексте.
+- **2 770 запросов** — сообщения с `type='user'` в том же окне (это запросы владельца,
+  включая подсказки агентам, а не вызовы API).
+- **79,2 млн / 19,0 млн токенов, 6,48 млрд чтений из кэша, $40.19** — суммы полей
+  `data.tokens` и `data.cost` по сообщениям `type='assistant'`, окно то же.
+  Стоимость — нижняя оценка: часть запусков была на бесплатных моделях.
+- **154 релиза** — сумма тегов по пяти репозиториям: 105 (`board-games-online`) +
+  2 (`auth`) + 16 (`visual-lab`) + 6 (`Kluchiki`) + 25 (`Опора`). У сайта,
+  MediaWorkers и бота тегов нет.
+- **1 145 автотестов** — 770 (`board-games-online`, прогон `node --test`) +
+  68 (`auth`, прогон) + 9 (`MediaWorkers`, `def test_`) + 138 (`Kluchiki`) +
+  160 (`Опора`). Считаются объявления тестов, а не строки.
+- **208 E2E** — `node_modules/.bin/playwright test --list` в `board-games-online`
+  («Total: 208 tests in 33 files»).
 - Количество коммитов по просьбе владельца не публикуется. Не возвращать.
 
-Если цифра изменилась — меняй её в двух местах: полоса `.aiwork-metrics` и футер карточки,
-плюс тизер на главной (`index.html` / `ru/index.html`).
+Скрипт пересчёта истории (без зависимостей, Node 22+ с `node:sqlite`):
+
+```js
+import { DatabaseSync } from 'node:sqlite';
+const db = new DatabaseSync(process.env.USERPROFILE + '/.local/share/opencode/opencode.db', { readOnly: true });
+const day = (ms) => new Date(ms).toISOString().slice(0, 10);
+const rows = db.prepare('select time_created, data, type from session_message').all();
+let user = 0, tin = 0, tout = 0, cr = 0, cost = 0; const days = new Set();
+for (const r of rows) {
+  const d = day(r.time_created);
+  if (d < '2026-11-06' || d > '2026-11-27') continue;
+  days.add(d);
+  if (r.type === 'user') user++;
+  const x = JSON.parse(r.data); const t = x.tokens;
+  if (r.type === 'assistant' && t) { tin += t.input || 0; tout += t.output || 0; cr += t.cache?.read || 0; cost += x.cost || 0; }
+}
+console.log(days.size, user, tin, tout, cr, cost);
+```
+
+Старые числа (18 / 1,074 / 37,6 млн / 5,8 млн / 2,66 млрд / $6.48) по этой
+базе не воспроизводятся: они считались в момент написания страницы по другому
+правилу, и точный запрос не сохранился.
 
 ## Решения, которые не надо отменять
 
@@ -94,6 +129,12 @@
 - Приватные репозитории — без ссылок на код, «demo on request». Секреты, токены,
   личные данные из логов и скриншотов не публиковать.
 - Честная рамка: владелец ставит задачи, принимает архитектуру и ревьюит; AI — исполнение.
+- Тон — отчёт, а не реклама. Владелец попросил убрать пафос (коммит `e5d75ad`): не писать
+  «real projects», «copilot», «доказывает», «демонстрирует», «исполнительный слой», «напарник»,
+  «цикл, который держит скорость». Заголовки простые: «Six projects», «What I did in these projects»,
+  «How the work went». В тексте — что сделано и чем проверено; если фраза звучит как презентация
+  инвесторам, переписать как отчёт. Короткие команды — в кавычках («план», «коммит»),
+  а не выдуманный синтаксис в `<code>`.
 - Языки зеркальные: любое изменение в EN повторять в RU (и наоборот).
 
 ## Деплой
@@ -145,4 +186,19 @@ GitHub Pages собирается 1–2 минуты. Потом провери�
 - `C:\VS\kat-hair-bot` — Telegram-бот, демо по запросу
 - `C:\VS\MediaWorkers` — Python-тулкит, https://github.com/TestSoulja/MediaWorkers
 - `C:\VS\visual-lab` — live: https://testsoulja.github.io/visual-lab/
+- `C:\VS\kluchi-staging` — Kluchiki: источник в приватном репозитории, публикуется
+  только артефакт; live: https://kluchiki.testersoulja.space/
+- `C:\VS\prl-helper-staging` — «Опора»; live: https://testsoulja.github.io/prl-helper/
 - сайт: `C:\VS\TestSoulja.github.io`
+
+## Обложки двух новых кейсов
+
+`kluchiki.jpg` и `opora.jpg` собраны не скриншотом страницы, а тремя настоящими
+снимками экранов на фоне палитры приложения: снимки `app/img/*.png` (Kluchiki,
+их делает `npm run shots` в проекте) и `site/img/*.png` («Опора»), три «телефона»
+в 1200×750, центр приподнят. Данные на снимках синтетические: «Пример: почта»,
+«Пример: банк», пароль `тест-пароль-для-снимка`. Ничего настоящего в кадр не попадает.
+
+Обновить обложку: заменить исходные PNG в проекте, пересобрать снимки, затем
+собрать картинку 1200×750 (headless Chrome, JPEG ~80 КБ). Проверить, что в кадре
+нет новых подписей, которых нет на живой странице.

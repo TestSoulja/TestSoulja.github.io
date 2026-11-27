@@ -1,0 +1,73 @@
+# testsoulja.github.io
+
+Personal site: a resume, a portfolio and a blog. Static GitHub Pages — no build step,
+no framework, no package manager.
+
+**Live:** https://testsoulja.github.io/ (EN) · https://testsoulja.github.io/ru/ (RU)
+
+## What is where
+
+| Path | Contents |
+| --- | --- |
+| `index.html` | home page: resume, AI-work teaser, short portfolio, blog list, contacts |
+| `ru/` | Russian mirror of the home page, the case study and all posts |
+| `portfolio/` | project pages: `AIWork/` (case book), `PersonalProjects/`, `SocialCasino/`, `TelegramBots/` |
+| `posts/` | blog articles, one directory per article |
+| `static/css/style.css` | one stylesheet for both languages |
+| `static/img/` | icons, project screenshots; `aiwork/` holds the case-book covers (1200×750) |
+| `static/pdf/` | resume PDFs, EN and RU |
+| `static/js/`, `static/assets/` | site scripts and vendored icons/fonts |
+| `_notes/` | notes for the next session: content rules, how the numbers are counted, deploy steps |
+| `AGENTS.md` | rules for an AI agent working in this repository |
+
+`_notes/` is not published: GitHub Pages runs Jekyll, and Jekyll ignores directories
+whose name starts with `_`.
+
+## Local preview
+
+```powershell
+cd C:\VS\TestSoulja.github.io
+python -m http.server 8777 --bind 127.0.0.1
+# http://127.0.0.1:8777/
+```
+
+Serve from the repository root: all links are absolute (`/static/…`), so a server
+started inside a subdirectory gives 404s for styles and images.
+
+Check before pushing: the console is clean, every `<img>` has `naturalWidth > 0`,
+there is no horizontal scroll at 390 / 768 / 1024 / 1440 px.
+
+## Deploy
+
+Commit to `main` and push. GitHub Pages publishes from the branch root in one to two
+minutes; then the live pages are worth a look:
+
+- https://testsoulja.github.io/
+- https://testsoulja.github.io/portfolio/AIWork/
+- https://testsoulja.github.io/ru/portfolio/AIWork/
+
+There is no staging copy: what is pushed is what is live.
+
+## Rules that are easy to break
+
+- **EN and RU are mirrors.** A change in one language is repeated in the other, translated,
+  not copied.
+- **The stylesheet is cached by version.** `style.css?v=3` in the `<link>`: after editing
+  the CSS, raise the number on every page that uses it, or browsers keep the old file.
+- **Sections on the home page are overlays.** `section { position: absolute; opacity: 0 }`
+  is the section switcher; the case-book page overrides it with `.aiwork-page section`.
+  Removing either rule hides whole sections.
+- **Numbers come from commands, not from memory.** The AI-work case book states counts of
+  tests, releases, days and tokens; `_notes/portfolio-aiwork.md` records the exact queries
+  behind them and what to update when a number changes.
+- **Nothing personal in public files.** No real records, passwords, addresses or diary
+  entries on screenshots: sample data only.
+
+## The AI-work case book
+
+`/portfolio/AIWork/` — eight projects, each with the task, what was built, the stack,
+a check and a live link. Case covers are real screenshots of the running apps, mounted
+on the app's own palette; the data on them is synthetic.
+
+Numbers currently on the page: 22 active days, 2,770 prompts, 154 tagged releases,
+1,145 automated tests, 208 E2E scenarios, 0 runtime dependencies in the two browser apps.
