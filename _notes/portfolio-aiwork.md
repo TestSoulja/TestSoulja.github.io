@@ -10,8 +10,8 @@
 - RU: `/ru/portfolio/AIWork/`
 - Панель-тизер со ссылкой на кейс-бук в секции «Портфолио» на главной: `index.html`, `ru/index.html`.
 
-На странице: hero + «Case book» (оглавление), 6 компетенций, 8 кейсов
-(широкая карточка + 6 обычных + широкая MediaWorkers), блок «Остальное портфолио»,
+На странице: hero + «Case book» (оглавление), 6 компетенций, 9 кейсов
+(широкая карточка + 6 обычных + две широкие: Psybase и MediaWorkers), блок «Остальное портфолио»,
 процесс, «как читать страницу», футер.
 
 ## Файлы
@@ -29,7 +29,7 @@
 
 `#capabilities`, `#cases`, `#more`, `#process`, `#transparency`;
 карточки: `#case-board-games`, `#case-auth`, `#case-site`, `#case-visual`,
-`#case-kat`, `#case-kluchiki`, `#case-opora`, `#case-media`.
+`#case-kat`, `#case-kluchiki`, `#case-opora`, `#case-psybase`, `#case-media`.
 
 ## Как добавить кейс
 
@@ -39,8 +39,8 @@
 3. EN: вставить карточку в `#cases` перед блоком `.aiwork-grid--2` (или внутрь него).
 4. RU: то же самое в `ru/portfolio/AIWork/index.html`, тексты перевести, не копировать английский.
 5. Добавить строку в `<nav class="aiwork-index">` (EN + RU), перенумеровать.
-6. Обновить счётчики: `<li><b>6</b><span>projects</span></li>`, заголовок
-   «Six projects», `meta description`, `og:description`, тизер на главной.
+6. Обновить счётчики: `<li><b>9</b><span>projects</span></li>`, заголовок
+   «Nine projects» / «Девять проектов», `meta description`, `og:description`, тизер на главной.
 7. Проверить на 390 / 768 / 1024 / 1440 px.
 
 Шаблон карточки:
@@ -84,19 +84,22 @@
 Страница и эти заметки очищены: цифр больше нет ни в одном файле репозитория,
 считать их заново не нужно. В полосе остались проекты, релизы, тесты и E2E.
 
-- **156 релизов** — сумма тегов по пяти репозиториям: 105 (`board-games-online`) +
-  2 (`auth`) + 16 (`visual-lab`) + 7 (`Kluchiki`, включая `v0.6.5`) + 26 (`Опора`, включая `v0.11.0`).
-  У сайта, MediaWorkers и бота тегов нет.
-- **1 157 автотестов** — 770 (`board-games-online`, прогон `node --test`) +
-  68 (`auth`, прогон) + 9 (`MediaWorkers`, `def test_`) + 139 (`Kluchiki 0.6.5`) +
-  171 (`Опора 0.11.0`, прогон `npm test`). Считаются объявления тестов, а не строки;
-  браузерные прогоны (`52` у «Опоры», `208` E2E у платформы) в эту сумму не входят.
-- **208 E2E** — `node_modules/.bin/playwright test --list` в `board-games-online`
+- **168 релизов** (сверено 04.12.2026) — сумма тегов `v*` по пяти репозиториям:
+  105 (`board-games-online`) + 2 (`auth`) + 19 (`visual-lab-staging`) + 12 (`kluchi-staging`) +
+  30 (`prl-helper-staging`). У сайта, Psybase, MediaWorkers и бота тегов нет, в сумму они не входят.
+- **1 310 автотестов** (сверено 04.12.2026) — 770 (`board-games-online`, прогон `node --test`,
+  TAP-репортер) + 68 (`auth`, прогон) + 218 (`kluchi-staging 0.11.0`, прогон `node --test tests/`) +
+  9 (`MediaWorkers`, объявления `def test_`: pytest в окружении не стоит) +
+  201 (`prl-helper-staging 0.15.0`, прогон `npm test`) + 44 (`psybase-staging`, `npm run check`).
+  Браузерные прогоны (`208` E2E у платформы) в эту сумму не входят.
+- **208 E2E** — `npx playwright test --list -c e2e/playwright.config.js` в `board-games-online`
   («Total: 208 tests in 33 files»).
+- Числа на странице — сумма карточек, а не отдельная оценка: если тесты одного проекта
+  пересчитаны, меняется и полоса. Полоса сходится с футерами карточек.
 - Количество коммитов по просьбе владельца не публикуется. Не возвращать.
 
 Русские числа в полосе пишутся с неразрывным пробелом между разрядами
-(«1 157»), английские — с запятой («1,157»): иначе «1157» читается как одно слово.
+(«1 310»), английские — с запятой («1,310»): иначе «1310» читается как одно слово.
 
 ## Решения, которые не надо отменять
 
@@ -109,7 +112,7 @@
 - Честная рамка: владелец ставит задачи, принимает архитектуру и ревьюит; AI — исполнение.
 - Тон — отчёт, а не реклама. Владелец попросил убрать пафос (коммит `e5d75ad`): не писать
   «real projects», «copilot», «доказывает», «демонстрирует», «исполнительный слой», «напарник»,
-  «цикл, который держит скорость». Заголовки простые: «Six projects», «What I did in these projects»,
+  «цикл, который держит скорость». Заголовки простые: «Nine projects», «What I did in these projects»,
   «How the work went». В тексте — что сделано и чем проверено; если фраза звучит как презентация
   инвесторам, переписать как отчёт. Короткие команды — в кавычках («план», «коммит»),
   а не выдуманный синтаксис в `<code>`.
@@ -148,7 +151,7 @@ GitHub Pages собирается 1–2 минуты. Потом провери�
   Не удалять, иначе секции исчезнут.
 - `body.page-post::before` ставит фон с питоном. Для кейс-бука переопределён
   `body.aiwork-page::before` (сетка + градиенты). Важна специфичность селектора с `body`.
-- У `style.css` в HTML стоит `?v=3`. После правок CSS поднять версию в обоих `index.html`
+- У `style.css` в HTML стоит `?v=5`. После правок CSS поднять версию в обоих `index.html`
   (и на страницах кейсов тоже), иначе браузер отдаст кэш.
 - Обложки ленивые (`loading="lazy"`). При full-page скриншотах сначала прокрутить страницу,
   иначе картинки будут пустыми.
@@ -163,13 +166,20 @@ GitHub Pages собирается 1–2 минуты. Потом провери�
 - `C:\VS\auth` — сервис авторизации, live: https://auth.testersoulja.space/
 - `C:\VS\kat-hair-bot` — Telegram-бот, демо по запросу
 - `C:\VS\MediaWorkers` — Python-тулкит, https://github.com/TestSoulja/MediaWorkers
-- `C:\VS\visual-lab` — live: https://testsoulja.github.io/visual-lab/
+- `C:\VS\visual-lab-staging` — Visual Lab, Next.js 16.4.6 / React 19.3.0 / Tailwind 4.3.3,
+  live: https://visual-lab.testersoulja.space/ (старый `testsoulja.github.io/visual-lab/` — 404)
 - `C:\VS\kluchi-staging` — Kluchiki: источник в приватном репозитории, публикуется
   только артефакт; live: https://kluchiki.testersoulja.space/
 - `C:\VS\prl-helper-staging` — «Опора»; live: https://testsoulja.github.io/prl-helper/
+- `C:\VS\psybase-staging` — Psybase, сборка `dist/` выкладывается на GitHub Pages;
+  live: https://testsoulja.github.io/psybase/
 - сайт: `C:\VS\TestSoulja.github.io`
 
-## Обложки двух новых кейсов
+## Обложки новых кейсов
+
+`psybase.jpg` — кроп живой страницы `https://testsoulja.github.io/psybase/` (блок «Что есть
+в базе»: 11 тем, 610 карточек источников, 14 страниц сборки), 1200×750, ~81 КБ. Данные
+на снимке — счётчики самой сборки, правок в кадре нет.
 
 `kluchiki.jpg` и `opora.jpg` собраны не скриншотом страницы, а тремя настоящими
 снимками экранов на фоне палитры приложения: снимки `app/img/*.png` (Kluchiki,

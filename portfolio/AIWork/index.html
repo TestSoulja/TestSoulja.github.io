@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eight projects — Sergei Ekker</title>
-  <meta name="description" content="Eight projects: a board-games platform, an auth service, a bilingual portfolio, visualizations, a Telegram bot, a Python toolkit, a password vault and an offline PWA for hard moments.">
+  <title>Nine projects — Sergei Ekker</title>
+  <meta name="description" content="Nine projects: a board-games platform, an auth service, a bilingual portfolio, visualizations, a Telegram bot, a Python toolkit, a password vault, an offline PWA for hard moments and a knowledge base on mental disorders.">
   <meta name="author" content="Sergei Ekker">
   <meta name="theme-color" content="#040404">
   <link rel="canonical" href="https://testsoulja.github.io/portfolio/AIWork/">
@@ -15,8 +15,8 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
-  <meta property="og:title" content="Eight projects — Sergei Ekker">
-  <meta property="og:description" content="Eight projects: live pages, tests and releases. 1,157 automated tests, 208 E2E scenarios.">
+  <meta property="og:title" content="Nine projects — Sergei Ekker">
+  <meta property="og:description" content="Nine projects: live pages, tests and releases. 1,310 automated tests, 208 E2E scenarios.">
   <meta property="og:image" content="https://testsoulja.github.io/static/img/aiwork/og.jpg">
   <meta property="og:url" content="https://testsoulja.github.io/portfolio/AIWork/">
 
@@ -41,10 +41,10 @@
   <header class="aiwork-hero">
     <div class="aiwork-hero-top">
       <div class="aiwork-hero-copy">
-        <p class="aiwork-eyebrow">November 2026</p>
-        <h1>Eight projects<br><span>and how they were built</span></h1>
+        <p class="aiwork-eyebrow">November — December 2026</p>
+        <h1>Nine projects<br><span>and how they were built</span></h1>
         <p class="aiwork-lead">
-          Eight working projects: live URLs, tests and releases. Each card below has the task,
+          Nine working projects: live URLs, tests and releases. Each card below has the task,
           what got built, the stack and a check. I set the tasks, chose the architecture and
           reviewed the result; most of the code was written with AI.
         </p>
@@ -64,15 +64,16 @@
           <li><a href="#case-kat"><span>05</span>$kat_hair bot<em>Private</em></a></li>
           <li><a href="#case-kluchiki"><span>06</span>Kluchiki<em>Live</em></a></li>
           <li><a href="#case-opora"><span>07</span>Опора<em>Live</em></a></li>
-          <li><a href="#case-media"><span>08</span>MediaWorkers<em>Repo</em></a></li>
+          <li><a href="#case-psybase"><span>08</span>Psybase<em>Live</em></a></li>
+          <li><a href="#case-media"><span>09</span>MediaWorkers<em>Repo</em></a></li>
         </ol>
       </nav>
     </div>
 
     <ul class="aiwork-metrics" aria-label="Workload at a glance">
-      <li><b>8</b><span>projects</span></li>
-      <li><b>156</b><span>tagged releases</span></li>
-      <li><b>1,157</b><span>automated tests</span></li>
+      <li><b>9</b><span>projects</span></li>
+      <li><b>168</b><span>tagged releases</span></li>
+      <li><b>1,310</b><span>automated tests</span></li>
       <li><b>208</b><span>E2E scenarios</span></li>
     </ul>
   </header>
@@ -103,7 +104,7 @@
       <article class="aiwork-skill">
         <span class="aiwork-skill-num">04</span>
         <h3>Testing</h3>
-        <p>1,157 automated tests and 208 E2E scenarios; checks run before a commit.</p>
+        <p>1,310 automated tests and 208 E2E scenarios; checks run before a commit.</p>
       </article>
       <article class="aiwork-skill">
         <span class="aiwork-skill-num">05</span>
@@ -121,7 +122,7 @@
   <section class="aiwork-section" id="cases">
     <div class="aiwork-section-head">
       <p class="aiwork-kicker">Selected work</p>
-      <h2>Eight projects</h2>
+      <h2>Nine projects</h2>
       <p>Task, what got built, the stack, a check and a link.</p>
     </div>
 
@@ -196,21 +197,21 @@
 
       <article id="case-visual" class="aiwork-case">
         <div class="aiwork-case-media">
-          <img src="/static/img/aiwork/visual-lab.jpg" width="1200" height="750" alt="Visual Lab page with five interactive demos" loading="lazy" decoding="async">
+          <img src="/static/img/aiwork/visual-lab.jpg" width="1200" height="750" alt="Visual Lab: a grid of interactive experiments with fractals and simulations" loading="lazy" decoding="async">
         </div>
         <div class="aiwork-case-body">
-          <p class="aiwork-case-kicker">Canvas · visualizations · GitHub Pages</p>
+          <p class="aiwork-case-kicker">Next.js · interactive experiments · own server</p>
           <h3>Visual Lab</h3>
-          <p class="aiwork-case-lead">Five interactive experiments in one page: Langton's ant, a math surface, Collatz, a fractal turtle and a slot simulator.</p>
+          <p class="aiwork-case-lead">Fifteen interactive experiments: fractals, tessellations, reaction–diffusion, a flock, gravity orbits and Fourier epicycles — each with its own parameters.</p>
           <ul class="aiwork-points">
-            <li>Everything is computed on Canvas 2D — no libraries, no build.</li>
-            <li>One page with navigation, responsive layout and reduced-motion support.</li>
-            <li>Old scattered scripts collected into a single published project.</li>
+            <li>Every experiment has its own route and set of parameters, from the Koch snowflake to Penrose tiling.</li>
+            <li>Next.js 16 and React 19 with a shared shell and an English version, replacing the earlier static page.</li>
+            <li>Production runs on its own VPS; <code>version.json</code> returns the version and commit, so the live site can be checked against the tag.</li>
           </ul>
-          <ul class="aiwork-chips"><li>Canvas 2D</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+          <ul class="aiwork-chips"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li></ul>
           <div class="aiwork-case-foot">
-            <span class="aiwork-result">5 demos · 1 page · 0 dependencies</span>
-            <a class="aiwork-link" href="https://testsoulja.github.io/visual-lab/" target="_blank" rel="noopener">Live site ↗</a>
+            <span class="aiwork-result">19 releases · v0.8.0 · 15 experiments</span>
+            <a class="aiwork-link" href="https://visual-lab.testersoulja.space/" target="_blank" rel="noopener">Live site ↗</a>
           </div>
         </div>
       </article>
@@ -251,7 +252,7 @@
           </ul>
           <ul class="aiwork-chips"><li>JavaScript</li><li>WebCrypto</li><li>IndexedDB</li><li>Service Worker</li><li>GitHub Pages</li></ul>
           <div class="aiwork-case-foot">
-            <span class="aiwork-result">7 releases · 139 tests · 0 dependencies</span>
+            <span class="aiwork-result">12 releases · 218 tests · 0 dependencies</span>
             <a class="aiwork-link" href="https://kluchiki.testersoulja.space/" target="_blank" rel="noopener">Live site ↗</a>
           </div>
         </div>
@@ -272,8 +273,29 @@
           </ul>
           <ul class="aiwork-chips"><li>JavaScript</li><li>PWA</li><li>Service Worker</li><li>IndexedDB</li><li>GitHub Pages</li></ul>
           <div class="aiwork-case-foot">
-            <span class="aiwork-result">26 releases · 171 tests · 0 dependencies</span>
+            <span class="aiwork-result">30 releases · 201 tests · 0 dependencies</span>
             <a class="aiwork-link" href="https://testsoulja.github.io/prl-helper/" target="_blank" rel="noopener">Live site ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-psybase" class="aiwork-case aiwork-case--wide">
+        <div class="aiwork-case-media">
+          <img src="/static/img/aiwork/psybase.jpg" width="1200" height="750" alt="Psybase: counters for the knowledge base and a list of eleven topics" loading="lazy" decoding="async">
+        </div>
+        <div class="aiwork-case-body">
+          <p class="aiwork-case-kicker">Static knowledge base · Node.js · GitHub Pages</p>
+          <h3>Psybase</h3>
+          <p class="aiwork-case-lead">A public knowledge base on mental disorders: 11 topics and 610 source cards, where every number in the text rests on a card, not on memory.</p>
+          <ul class="aiwork-points">
+            <li>A <code>numguard</code> check: a number without a source card fails the build instead of slipping through — blocks with no card in place: zero.</li>
+            <li>A Node.js build with no dependencies: 14 pages, a sitemap and a language-parity check in one <code>npm run check</code>.</li>
+            <li>Texts, sources and the checking rules live in one repository; the build ships to GitHub Pages.</li>
+          </ul>
+          <ul class="aiwork-chips"><li>Node.js</li><li>Markdown</li><li>GitHub Pages</li></ul>
+          <div class="aiwork-case-foot">
+            <span class="aiwork-result">11 topics · 610 cards · 44 tests</span>
+            <a class="aiwork-link" href="https://testsoulja.github.io/psybase/" target="_blank" rel="noopener">Live site ↗</a>
           </div>
         </div>
       </article>
