@@ -887,20 +887,17 @@ body.lightbox-open { overflow: hidden; }
 .aiwork-teaser {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-  gap: 28px;
-  align-items: center;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   margin-bottom: 28px;
-  padding: 28px 30px;
   overflow: hidden;
   color: #fff;
   background:
-    radial-gradient(620px 260px at 8% -20%, rgba(30, 144, 255, .30), transparent 65%),
-    radial-gradient(520px 260px at 100% 120%, rgba(124, 92, 255, .20), transparent 60%),
+    radial-gradient(620px 300px at 6% -20%, rgba(30, 144, 255, .28), transparent 65%),
+    radial-gradient(520px 300px at 100% 120%, rgba(124, 92, 255, .20), transparent 60%),
     rgba(255, 255, 255, .045);
   border: 1px solid rgba(255, 255, 255, .12);
   border-radius: 16px;
-  transition: border-color .3s, transform .3s, background-color .3s;
+  transition: border-color .3s;
 }
 .aiwork-teaser::after {
   content: "";
@@ -913,12 +910,22 @@ body.lightbox-open { overflow: hidden; }
   background-size: 34px 34px;
   mask-image: linear-gradient(90deg, transparent 20%, #000 100%);
 }
-.aiwork-teaser:hover {
+.aiwork-teaser:hover { border-color: rgba(30, 144, 255, .45); }
+.aiwork-teaser-part {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 30px;
   color: #fff;
-  border-color: rgba(30, 144, 255, .65);
-  transform: translateY(-2px);
+  transition: background-color .3s;
 }
-.aiwork-teaser-copy { position: relative; z-index: 1; }
+.aiwork-teaser-part:hover { color: #fff; background: rgba(30, 144, 255, .07); }
+.aiwork-teaser-part + .aiwork-teaser-part {
+  border-left: 1px solid rgba(255, 255, 255, .12);
+}
+.aiwork-teaser-part--client { background: rgba(124, 92, 255, .06); }
+.aiwork-teaser-part--client:hover { background: rgba(124, 92, 255, .12); }
 .aiwork-teaser-kicker {
   display: inline-flex;
   align-items: center;
@@ -939,21 +946,29 @@ body.lightbox-open { overflow: hidden; }
   background: #1e90ff;
   box-shadow: 0 0 12px rgba(30, 144, 255, .9);
 }
+.aiwork-teaser-part--client .aiwork-teaser-kicker { color: #c4b5ff; }
+.aiwork-teaser-part--client .aiwork-teaser-kicker::before {
+  background: #8b6cff;
+  box-shadow: 0 0 12px rgba(139, 108, 255, .9);
+}
 .aiwork-teaser h3 {
   margin: 0 0 8px;
-  font-size: 1.55rem;
+  font-size: 1.5rem;
   line-height: 1.2;
 }
 .aiwork-teaser p {
   max-width: 620px;
   margin: 0 0 16px;
   color: #aab4c6;
-  font-size: .95rem;
+  font-size: .92rem;
 }
 .aiwork-teaser-cta {
   display: inline-flex;
   align-items: center;
+  align-self: flex-start;
   gap: 7px;
+  margin-top: auto;
+  padding-top: 18px;
   font-family: "Poppins", sans-serif;
   font-size: .84rem;
   font-weight: 600;
@@ -963,28 +978,27 @@ body.lightbox-open { overflow: hidden; }
   content: "→";
   transition: transform .3s;
 }
-.aiwork-teaser:hover .aiwork-teaser-cta::after { transform: translateX(4px); }
+.aiwork-teaser-part:hover .aiwork-teaser-cta::after { transform: translateX(4px); }
 .aiwork-teaser-stats {
-  position: relative;
-  z-index: 1;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px 20px;
-  padding-left: 24px;
-  border-left: 1px solid rgba(255, 255, 255, .12);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 16px;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, .10);
 }
 .aiwork-teaser-stats div b {
   display: block;
   font-family: "Poppins", sans-serif;
-  font-size: 1.7rem;
+  font-size: 1.45rem;
   line-height: 1;
   color: #fff;
 }
 .aiwork-teaser-stats div span {
   display: block;
   margin-top: 4px;
-  font-size: .7rem;
-  letter-spacing: .12em;
+  font-size: .64rem;
+  letter-spacing: .1em;
   text-transform: uppercase;
   color: #7f8ba3;
 }
@@ -1053,6 +1067,14 @@ body.aiwork-page::before {
   text-transform: uppercase;
   color: #7f8ba3;
 }
+.aiwork-index-title--client {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+  color: #c4b5ff;
+}
+.aiwork-index-list--client a span { color: #a78bfa; }
+.aiwork-index-list--client a em { color: #b7a6ff; }
 .aiwork-index ol { margin: 0; padding: 0; list-style: none; }
 .aiwork-index a {
   display: flex;
@@ -1149,7 +1171,7 @@ body.aiwork-page::before {
 
 .aiwork-metrics {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1px;
   margin: 0;
   padding: 0;
@@ -1202,6 +1224,14 @@ body.aiwork-page::before {
 .aiwork-page .aiwork-section { scroll-margin-top: 76px; }
 
 .aiwork-section { margin-top: 76px; }
+.aiwork-page #clients {
+  margin-top: 56px;
+  padding-top: 44px;
+  border-top: 1px solid rgba(255, 255, 255, .10);
+}
+#clients .aiwork-kicker { color: #c4b5ff; }
+#clients .aiwork-case:hover { border-color: rgba(139, 108, 255, .5); }
+#clients .aiwork-points li::before { border-color: #8b6cff; }
 .aiwork-section-head { max-width: 760px; margin-bottom: 28px; }
 .aiwork-kicker {
   margin: 0 0 8px;
@@ -1472,6 +1502,7 @@ body.aiwork-page::before {
 
 @media (max-width: 991px) {
   .aiwork-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .aiwork-metrics li:last-child { grid-column: 1 / -1; }
   .aiwork-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .aiwork-case--featured { grid-template-columns: 1fr; }
   .aiwork-case--featured .aiwork-case-media img { aspect-ratio: 16 / 10; }
@@ -1483,7 +1514,10 @@ body.aiwork-page::before {
   .aiwork-more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .aiwork-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .aiwork-teaser { grid-template-columns: 1fr; }
-  .aiwork-teaser-stats { padding-left: 0; padding-top: 18px; border-left: 0; border-top: 1px solid rgba(255, 255, 255, .12); }
+  .aiwork-teaser-part + .aiwork-teaser-part {
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, .12);
+  }
 }
 
 @media (max-width: 860px) {
@@ -1499,8 +1533,10 @@ body.aiwork-page::before {
   .aiwork-grid--2, .aiwork-grid--3 { grid-template-columns: 1fr; }
   .aiwork-steps { grid-template-columns: 1fr; }
   .aiwork-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .aiwork-teaser { padding: 22px 20px; }
+  .aiwork-metrics li:last-child { grid-column: 1 / -1; }
+  .aiwork-teaser-part { padding: 22px 20px; }
   .aiwork-teaser h3 { font-size: 1.3rem; }
+  .aiwork-teaser-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .aiwork-case-body { padding: 20px; }
   .aiwork-case--featured h3 { font-size: 1.5rem; }
   .aiwork-footer { margin-top: 48px; }
