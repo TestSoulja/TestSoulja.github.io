@@ -55,7 +55,7 @@ There is no staging copy: what is pushed is what is live.
 
 - **EN and RU are mirrors.** A change in one language is repeated in the other, translated,
   not copied.
-- **The stylesheet is cached by version.** `style.css?v=5` in the `<link>`: after editing
+- **The stylesheet is cached by version.** `style.css?v=6` in the `<link>`: after editing
   the CSS, raise the number on every page that uses it, or browsers keep the old file.
 - **Sections on the home page are overlays.** `section { position: absolute; opacity: 0 }`
   is the section switcher; the case-book page overrides it with `.aiwork-page section`.
@@ -69,10 +69,13 @@ There is no staging copy: what is pushed is what is live.
 
 ## The AI-work case book
 
-`/portfolio/AIWork/` — nine projects, each with the task, what was built, the stack,
-a check and a live link. Case covers are real screenshots of the running apps, mounted
-on the app's own palette; the data on them is synthetic. The newest case is Psybase,
-a knowledge base on mental disorders.
+`/portfolio/AIWork/` — eleven projects: nine own projects, each with the task, what was built,
+the stack, a check and a live link, plus two anonymized client tasks (mail authentication and a
+WordPress canonical and speed fix) with no client names, domains or contacts. Case covers are real
+screenshots of the running apps, mounted on the app's own palette; the data on them is synthetic,
+and the two client cases use drawn covers instead. The newest own case is Psybase, a knowledge base
+on mental disorders.
 
-Numbers currently on the page: 168 tagged releases, 1,310 automated tests,
-208 E2E scenarios across nine projects.
+Numbers currently on the page: 11 projects, 168 tagged releases, 1,310 automated tests,
+208 E2E scenarios. Releases, tests and E2E come from the nine own projects; the two client cases
+add to the project count only.

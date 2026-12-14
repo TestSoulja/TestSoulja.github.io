@@ -1288,6 +1288,7 @@ body.aiwork-page::before {
 .aiwork-case--wide h3 { font-size: 1.8rem; }
 .aiwork-case-body {
   display: flex;
+  flex: 1;
   flex-direction: column;
   padding: 24px 26px 22px;
 }
