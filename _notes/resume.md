@@ -16,7 +16,7 @@
 
 ## Структура секции
 
-Секция — колонка `#resume` в общей сетке главной (рядом `#blog`) с пятью `<details class="hp-details">`:
+Секция — отдельный блок `#resume` на главной (после Portfolio, перед Contacts) с пятью `<details class="hp-details">`:
 About (раскрыт) → Experience → Education → Skills → Professional interests. Внутри `.hp-detail`
 полное содержимое: факты и кнопки в About, `.hp-entry` для опыта и образования, `.hp-skill`
 для навыков, `.hp-interests` для интересов. Стили секции привязаны к `.home-page`.

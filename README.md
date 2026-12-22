@@ -1,6 +1,6 @@
 # testsoulja.github.io
 
-Personal site: a resume, a portfolio and a blog. Static GitHub Pages — no build step,
+Personal site: a resume and a portfolio. Static GitHub Pages — no build step,
 no framework, no package manager.
 
 **Live:** https://testsoulja.github.io/ (EN) · https://testsoulja.github.io/ru/ (RU)
@@ -9,10 +9,9 @@ no framework, no package manager.
 
 | Path | Contents |
 | --- | --- |
-| `index.html` | home page: resume, AI-work teaser, short portfolio, blog list, contacts |
-| `ru/` | Russian mirror of the home page, the case study and all posts |
+| `index.html` | home page: resume, AI-work teaser, short portfolio, contacts |
+| `ru/` | Russian mirror of the home page and the portfolio pages |
 | `portfolio/` | project pages: `AIWork/` (case book), `PersonalProjects/`, `SocialCasino/`, `TelegramBots/` |
-| `posts/` | blog articles, one directory per article |
 | `static/css/style.css` | one stylesheet for both languages: neutral graphite palette, warm orange accent, system fonts, no external font requests |
 | `static/img/` | icons, project screenshots; `aiwork/` holds the case-book covers (1200×750) |
 | `static/pdf/` | resume PDFs, EN and RU |
@@ -53,15 +52,17 @@ There is no staging copy: what is pushed is what is live.
 
 ## Rules that are easy to break
 
+- **The public site has 10 HTML pages:** two home pages (`/` and `/ru/`) and eight
+  portfolio/case-book pages in EN and RU.
 - **EN and RU are mirrors.** A change in one language is repeated in the other, translated,
   not copied.
-- **The stylesheet is cached by version.** `style.css?v=8` in the `<link>`: after editing
+- **The stylesheet is cached by version.** `style.css?v=9` in the `<link>`: after editing
   the CSS, raise the number on every page that uses it, or browsers keep the old file.
-  `main.js?v=3` is loaded by both home pages only.
+  `main.js?v=4` is loaded by both home pages only.
 - **The home page is a normal scrolling document.** Navigation uses native `#header`,
   `#resume`, `#portfolio`, `#contact` anchors; sections are not overlays and are all visible.
   The EN↔RU switcher keeps the current hash and proportional scroll position through
-  `sessionStorage`. Mobile navigation, blog tag filtering and the lightbox stay in `main.js`.
+  `sessionStorage`. Mobile navigation and the lightbox stay in `main.js`.
 - **Numbers come from commands, not from memory.** The AI-work case book states counts of
   projects, releases and tests; `_notes/portfolio-aiwork.md` records the exact queries
   behind them and what to update when a number changes. Days worked, prompt counts,

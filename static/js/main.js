@@ -146,29 +146,7 @@
   });
 
   /* ------------------------------------------------------------------ *
-   * Blog tag filter (replaces Isotope)
-   * ------------------------------------------------------------------ */
-  var filterList = select("#portfolio-flters");
-  if (filterList) {
-    var items = select(".portfolio-container .portfolio-item", true);
-    filterList.addEventListener("click", function (event) {
-      var target = event.target.closest("li[data-filter]");
-      if (!target) return;
-
-      filterList.querySelectorAll("li").forEach(function (li) {
-        li.classList.remove("filter-active");
-      });
-      target.classList.add("filter-active");
-
-      var filter = target.getAttribute("data-filter");
-      items.forEach(function (item) {
-        item.hidden = filter !== "*" && !item.classList.contains(filter.slice(1));
-      });
-    });
-  }
-
-  /* ------------------------------------------------------------------ *
-   * Lightbox for portfolio cards and blog posts
+   * Lightbox for portfolio cards
    * Loads the target page in an iframe only when it is opened.
    * ------------------------------------------------------------------ */
   var detailLinks = select(".portfolio-details-lightbox", true);
