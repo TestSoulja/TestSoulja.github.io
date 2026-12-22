@@ -13,7 +13,7 @@ no framework, no package manager.
 | `ru/` | Russian mirror of the home page, the case study and all posts |
 | `portfolio/` | project pages: `AIWork/` (case book), `PersonalProjects/`, `SocialCasino/`, `TelegramBots/` |
 | `posts/` | blog articles, one directory per article |
-| `static/css/style.css` | one stylesheet for both languages |
+| `static/css/style.css` | one stylesheet for both languages: neutral graphite palette, warm orange accent, system fonts, no external font requests |
 | `static/img/` | icons, project screenshots; `aiwork/` holds the case-book covers (1200×750) |
 | `static/pdf/` | resume PDFs, EN and RU |
 | `static/js/`, `static/assets/` | site scripts and vendored icons/fonts |
@@ -55,11 +55,13 @@ There is no staging copy: what is pushed is what is live.
 
 - **EN and RU are mirrors.** A change in one language is repeated in the other, translated,
   not copied.
-- **The stylesheet is cached by version.** `style.css?v=7` in the `<link>`: after editing
+- **The stylesheet is cached by version.** `style.css?v=8` in the `<link>`: after editing
   the CSS, raise the number on every page that uses it, or browsers keep the old file.
-- **Sections on the home page are overlays.** `section { position: absolute; opacity: 0 }`
-  is the section switcher; the case-book page overrides it with `.aiwork-page section`.
-  Removing either rule hides whole sections.
+  `main.js?v=3` is loaded by both home pages only.
+- **The home page is a normal scrolling document.** Navigation uses native `#header`,
+  `#resume`, `#portfolio`, `#contact` anchors; sections are not overlays and are all visible.
+  The EN↔RU switcher keeps the current hash and proportional scroll position through
+  `sessionStorage`. Mobile navigation, blog tag filtering and the lightbox stay in `main.js`.
 - **Numbers come from commands, not from memory.** The AI-work case book states counts of
   projects, releases and tests; `_notes/portfolio-aiwork.md` records the exact queries
   behind them and what to update when a number changes. Days worked, prompt counts,

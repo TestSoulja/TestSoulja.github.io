@@ -7,29 +7,19 @@
 
 | Что | Где |
 | --- | --- |
-| Секция EN | `index.html`, `<section id="resume" class="about">` |
+| Секция EN | `index.html`, `<section id="resume" class="hp-panel">` |
 | Секция RU | `ru/index.html`, то же место |
-| Стили | `static/css/style.css`: `.resume-*`, `.experience`, `.exp-points`, `.wrapper .when` |
+| Стили | `static/css/style.css`: `.hp-details`, `.hp-detail`, `.hp-entry`, `.hp-entry-head`, `.hp-skill`, `.hp-interests` |
 | PDF EN | `static/pdf/SergeiEkker_en.pdf` |
 | PDF RU | `static/pdf/SergeiEkker_ru.pdf` |
 | Исходники PDF | `_notes/resume-src/resume-en.html`, `resume-ru.html`, `resume.css` |
 
 ## Структура секции
 
-`about-me` (фото + краткое интро, 3 факта, кнопки PDF / кейсы / GitHub) →
-`experience` (KamaGames, самостоятельные проекты) → `education` → `skills` → `interests`.
-
-Опыт и образование используют один шаблон строки:
-
-```html
-<div class="wrapper">
-  <div><svg class="icon"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>Название</b> — должность</div>
-  <div class="when">Город · 12.2021–05.2023</div>
-</div>
-```
-
-`.wrapper` — две колонки на десктопе, одна на ≤767 px (`.when` уходит под строку).
-Не возвращать инлайновый `style="text-align: right"` — на мобильных он ломает вёрстку.
+Секция — колонка `#resume` в общей сетке главной (рядом `#blog`) с пятью `<details class="hp-details">`:
+About (раскрыт) → Experience → Education → Skills → Professional interests. Внутри `.hp-detail`
+полное содержимое: факты и кнопки в About, `.hp-entry` для опыта и образования, `.hp-skill`
+для навыков, `.hp-interests` для интересов. Стили секции привязаны к `.home-page`.
 
 ## Правила контента
 

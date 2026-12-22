@@ -7,7 +7,7 @@
   <meta name="description" content="Сергей Эккер — портфолио, резюме и немного больше">
   <meta name="keywords" content="Python, гейм-дизайн">
   <meta name="author" content="Sergei Ekker">
-  <meta name="theme-color" content="#040404">
+  <meta name="theme-color" content="#101112">
   <link rel="canonical" href="https://testsoulja.github.io/ru/">
   <link rel="alternate" hreflang="en" href="https://testsoulja.github.io/">
   <link rel="alternate" hreflang="ru" href="https://testsoulja.github.io/ru/">
@@ -22,463 +22,101 @@
   <meta property="og:url" content="https://testsoulja.github.io/ru/">
 
   <link rel="icon" href="/static/img/favicon.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400&amp;family=Poppins:wght@400;500;600;700&amp;family=Raleway:wght@400;600;700&amp;display=swap">
-  <link rel="preload" as="image" href="/static/img/bg.jpg">
-  <link rel="stylesheet" href="/static/css/style.css?v=7">
-  <script src="/static/js/main.js?v=2" defer></script>
+  <link rel="stylesheet" href="/static/css/style.css?v=8">
+  <script src="/static/js/main.js?v=3" defer></script>
 </head>
-<body>
+<body class="home-page">
 <div class="lang-switcher" role="group" aria-label="Язык">
   <a href="/" hreflang="en" lang="en">EN</a>
   <a class="is-active" href="/ru/" hreflang="ru" lang="ru" aria-current="true">RU</a>
 </div>
-<main id="main">
-
-  <!-- Шапка -->
-  <header id="header">
-    <div class="container">
-      <h1><a href="/ru/">Сергей Эккер</a></h1>
-      <h2>Гейм-дизайнер <span>· Full-stack разработчик</span></h2>
-
-      <nav id="navbar" class="navbar" aria-label="Основная навигация">
-        <ul>
-          <li><a class="nav-link active" href="#header">Главная</a></li>
-          <li><a class="nav-link" href="#resume">Резюме</a></li>
-          <li><a class="nav-link" href="#portfolio">Портфолио</a></li>
-          <li><a class="nav-link" href="#contact">Контакты</a></li>
-        </ul>
-        <button class="mobile-nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navbar">
-          <svg class="icon icon-menu" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-list"></use></svg>
-          <svg class="icon icon-x" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-x"></use></svg>
-        </button>
-      </nav>
-
-      <div class="social-links">
-        <a href="https://t.me/TerTro" class="telegram" aria-label="Telegram">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bxl-telegram"></use></svg>
-        </a>
-        <a href="https://github.com/TestSoulja" class="github" aria-label="GitHub">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-github"></use></svg>
-        </a>
-        <a href="mailto:testersoulja@gmail.com" class="email" aria-label="Эл. почта">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-envelope"></use></svg>
-        </a>
-      </div>
-    </div>
+<main id="main" class="hp-main">
+  <header id="header" class="hp-header">
+    <a class="hp-brand" href="#header"><span class="hp-brand-mark">SE</span><span class="hp-brand-name">Сергей Эккер</span></a>
+    <nav id="navbar" class="navbar" aria-label="Основная навигация">
+      <ul>
+        <li><a class="nav-link active" href="#header">Главная</a></li>
+        <li><a class="nav-link" href="#resume">Резюме</a></li>
+        <li><a class="nav-link" href="#portfolio">Портфолио</a></li>
+        <li><a class="nav-link" href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <!-- Резюме -->
-  <section id="resume" class="about">
-    <div class="about-me container">
-      <div class="section-title">
-        <h2>Резюме</h2>
-        <p>Опыт и навыки</p>
+  <div class="hp-hero">
+    <div class="hp-intro">
+      <div class="hp-identity">
+        <img class="hp-portrait" src="/static/img/me.jpg" width="375" height="500" alt="Сергей Эккер">
+        <div><h1>Сергей Эккер</h1><div class="hp-role">Гейм-дизайнер · Full-stack разработчик</div></div>
       </div>
-
-      <div class="row">
-        <div class="col-lg-4">
-          <img src="/static/img/me.jpg" class="img-fluid" width="375" height="500" alt="Сергей Эккер" loading="lazy" decoding="async">
-        </div>
-        <div class="col-lg-8 pt-4 pt-lg-0 content">
-          <h3>Гейм-дизайнер · Full-stack разработчик</h3>
-          <p class="resume-lead">Гейм-дизайн в социальном казино, затем девять самостоятельных проектов с живыми адресами, тестами и релизами.</p>
-          <ul class="resume-facts">
-            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-controller"></use></svg><span><strong>Опыт:</strong> KamaGames, 2021–2023; самостоятельные проекты с 2023 года.</span></li>
-            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-file-code-line"></use></svg><span><strong>Стек:</strong> Python, Node.js, WebSocket, SQLite, Playwright, Git.</span></li>
-            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-diagram-3"></use></svg><span><strong>Фокус:</strong> гейм-дизайн, баланс и ивенты, full-stack веб, тестирование.</span></li>
-          </ul>
-          <div class="resume-actions">
-            <a class="resume-btn resume-btn--primary" href="/static/pdf/SergeiEkker_ru.pdf">Резюме (PDF)</a>
-            <a class="resume-btn" href="/ru/portfolio/AIWork/">Кейсы</a>
-            <a class="resume-btn" href="https://github.com/TestSoulja" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
+      <p>Гейм-дизайн в социальном казино, затем девять самостоятельных проектов с живыми адресами, тестами и релизами.</p>
+      <div class="hp-actions"><a href="#portfolio">Портфолио ↓</a><a href="/static/pdf/SergeiEkker_ru.pdf">Резюме (PDF) ↗</a></div>
+      <div class="hp-links">
+        <a href="https://t.me/TerTro" aria-label="Telegram">Telegram ↗</a>
+        <a href="https://github.com/TestSoulja" aria-label="GitHub">GitHub ↗</a>
+        <a href="mailto:testersoulja@gmail.com" aria-label="Email">Email ↗</a>
       </div>
     </div>
+    <svg class="hp-board" viewBox="0 0 440 330" aria-hidden="true">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#55595d"/></pattern>
+<pattern id="checks" width="80" height="80" patternUnits="userSpaceOnUse"><path fill="#383b3e" d="M0 0h40v40H0zm40 40h40v40H40z"/><path fill="none" stroke="#6f7377" stroke-width=".7" d="M0 0H80V80H0ZM40 0V80M0 40H80"/></pattern>
+<linearGradient id="gold"><stop stop-color="#ffe0b7"/><stop offset=".45" stop-color="#ffab61"/><stop offset="1" stop-color="#c85d28"/></linearGradient>
+<g id="disc" stroke="#989ca0"><path fill="#2e2e2e" d="M-19 0v10a19 10 0 0 0 38 0V0"/><ellipse rx="19" ry="10" fill="#5d6165"/><ellipse rx="13" ry="6" fill="none"/></g></defs>
+<path fill="url(#dots)" d="M0 0H440V330H0Z"/>
+<g transform="translate(220 70) matrix(.8 .45 -.8 .45 0 0)">
+<rect y="54" x="54" width="240" height="240" fill="none" stroke="#74777b" stroke-dasharray="4 6"/>
+<rect y="27" x="27" width="240" height="240" fill="#171717" stroke="#5c6064"/>
+<rect y="12" x="12" width="240" height="240" fill="#2c2c2c" stroke="#707478"/>
+<rect width="240" height="240" fill="#1c1c1c" stroke="#8d9195"/><rect width="240" height="240" fill="url(#checks)"/>
+<path d="M80 80h40v40H80zM160 120h40v40h-40zM40 160h40v40H40z" fill="#ffad67" opacity=".85"/></g>
+<use href="#disc" x="124" y="160"/><use href="#disc" x="156" y="211"/><use href="#disc" x="316" y="160"/><use href="#disc" x="284" y="214"/>
+<g transform="translate(220 158)" fill="url(#gold)" stroke="#ffce96"><path d="M-30 0Q-30-11-22-15Q-10-29-12-53H12Q10-29 22-15Q30-11 30 0C30 18-30 18-30 0Z"/><ellipse cy="-53" rx="18" ry="7"/><circle cy="-75" r="22"/></g>
+<path stroke="#ffad67" fill="none" stroke-width="2" d="M100 74h14m-7-7v14M336 247h14m-7-7v14M303 66h14m-7-7v14"/></svg>
+  </div>
 
-    <div class="experience container">
-      <div class="section-title">
-        <h2>Опыт работы</h2>
-      </div>
-
-      <div class="wrapper">
-        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>KamaGames</b> — гейм-дизайнер</div>
-        <div class="when">Москва · 12.2021–05.2023</div>
-      </div>
-      <ul class="exp-points">
-        <li>Механики и баланс: ивенты, окно покупки сезонного пропуска, подарок другу, программа лояльности.</li>
-        <li>Дизайн-документация, конфиги ивентов и анализ результатов запуска; работа с командой и проверка реализованного.</li>
-        <li>Расчёты баланса автоматизированы на Python.</li>
-      </ul>
-      <div class="edu-gap"></div>
-      <div class="line"></div>
-      <div class="edu-gap"></div>
-
-      <div class="wrapper">
-        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>Самостоятельные проекты</b> — дизайн и разработка</div>
-        <div class="when">2023–2026</div>
-      </div>
-      <ul class="exp-points">
-        <li>«Настольные игры онлайн»: 14 игр с ходами по очереди, лобби, комнаты, боты, часы, PWA и мобильный интерфейс; проект в проде, 770 тестов и 208 E2E-сценариев.</li>
-        <li>Сервис авторизации, визуализации Visual Lab, Python-тулкит MediaWorkers, Telegram-бот записи и этот двуязычный сайт.</li>
-        <li>Планы, ревью и релизы записаны в репозитории — <a href="/ru/portfolio/AIWork/">одиннадцать кейсов с проверками</a>.</li>
-      </ul>
-    </div>
-
-    <div class="education container">
-      <div class="section-title">
-        <h2>Образование</h2>
-      </div>
-
-      <div class="wrapper">
-        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>ГБОУ Школа № 1929</b></div>
-        <div class="when">Москва</div>
-      </div>
-      <div class="wrapper">
-        <div>Среднее профессиональное</div>
-        <div class="when">2004-2015</div>
-      </div>
-      <div class="edu-gap"></div>
-      <div class="line"></div>
-      <div class="edu-gap"></div>
-
-      <div class="wrapper">
-        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>МБЛ при Первом МГМУ им. И.М. Сеченова</b></div>
-        <div class="when">Москва</div>
-      </div>
-      <div class="wrapper">
-        <div>Дополнительное образование</div>
-        <div class="when">2013-2014</div>
-      </div>
-      <div class="edu-gap"></div>
-      <div class="line"></div>
-      <div class="edu-gap"></div>
-
-      <div class="wrapper">
-        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>РГХПУ им. С.Г. Строганова</b></div>
-        <div class="when">Москва</div>
-      </div>
-      <div class="wrapper">
-        <div>Дополнительное образование</div>
-        <div class="when">2014-2015</div>
-      </div>
-      <div class="edu-gap"></div>
-      <div class="line"></div>
-      <div class="edu-gap"></div>
-
-      <div class="wrapper">
-        <div><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-chevron-right"></use></svg> <b>НИУ ВШЭ (Высшая школа экономики)</b></div>
-        <div class="when">Москва</div>
-      </div>
-      <div class="wrapper">
-        <div>Бакалавриат (Дизайн, медиа, коммуникации)</div>
-        <div class="when">2015-2019</div>
-      </div>
-    </div>
-
-    <div class="skills container">
-      <div class="section-title">
-        <h2>Навыки</h2>
-      </div>
-
-      <h3>Языки</h3>
-      <p>Родной русский, английский B1</p>
-
-      <h3>Программирование</h3>
-      <p>Python, JavaScript, Node.js, SQL (SQLite, MS SQL), Java, C#</p>
-
-      <h3>Инструменты</h3>
-      <p>Git, Playwright, Cloudflare Workers, Caddy, GitHub Pages, Autodesk 3ds Max, Unity, Adobe Photoshop, Visual Studio Code, Atlassian Jira, Atlassian Confluence</p>
-
-      <h3>Гейм-дизайн</h3>
-      <p>Механики и баланс, ивенты, дизайн-документация, анализ запусков</p>
-
-      <h3>Гибкие навыки</h3>
-      <p>Коммуникабельность, умение работать в команде, нестандартное творческое мышление, эмпатия, личная эффективность</p>
-    </div>
-
-    <div class="interests container">
-      <div class="section-title">
-        <h2>Профессиональные интересы</h2>
-      </div>
-
-      <div class="interests-grid">
-        <div class="icon-box">
-          <svg class="icon" style="color: #3b885d" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-file-code-line"></use></svg>
-          <h3>Программирование игр</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #f358de" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-diagram-3"></use></svg>
-          <h3>Прототипирование</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #f08f35" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-controller"></use></svg>
-          <h3>Гейм-дизайн</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #29abcc" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-image"></use></svg>
-          <h3>Дизайн локаций</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #ffbb2c" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-lamp"></use></svg>
-          <h3>Дизайн</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #5578ff" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-bar-chart-box-line"></use></svg>
-          <h3>Аналитика</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #e80368" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-book-mark-line"></use></svg>
-          <h3>Техническая литература</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #e361ff" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-slideshow-line"></use></svg>
-          <h3>Веб-дизайн</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #11dbcf" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-terminal-box-line"></use></svg>
-          <h3>Алгоритмы</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #ffa76e" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-server-line"></use></svg>
-          <h3>Бэкенд</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #47aeff" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-database-2-line"></use></svg>
-          <h3>Структуры данных</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #4233ff" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-gpu-card"></use></svg>
-          <h3>Программное обеспечение</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #b2904f" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-badge-3d"></use></svg>
-          <h3>3D-моделирование</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #b20969" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-computer-line"></use></svg>
-          <h3>Фронтенд</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #ff5828" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-person-video3"></use></svg>
-          <h3>Визуализация</h3>
-        </div>
-        <div class="icon-box">
-          <svg class="icon" style="color: #29cc61" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#ri-database-line"></use></svg>
-          <h3>Тестирование</h3>
-        </div>
-      </div>
+  <section id="portfolio" class="hp-section">
+    <div class="hp-heading"><h2>Портфолио</h2><a href="/ru/portfolio/AIWork/">AI Work ↗</a></div>
+    <div class="hp-cards">
+      <a class="hp-card" href="/ru/portfolio/AIWork/#cases">
+        <h3><svg class="hp-card-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 9v12M15 9v12M3 15h18"/></svg>Девять своих проектов</h3>
+        <p>Живые сборки с тестами, релизами и рабочей ссылкой — от платформы настольных игр до базы знаний.</p>
+        <div class="hp-stats"><div><strong>9</strong>проектов</div><div><strong>168</strong>релизов</div><div><strong>1 310</strong>тестов</div><div><strong>208</strong>E2E</div></div>
+        <span class="hp-more">Смотреть проекты ↗</span>
+      </a>
+      <a class="hp-card" href="/ru/portfolio/AIWork/#clients">
+        <h3><svg class="hp-card-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Две клиентские задачи</h3>
+        <p>Обезличенные задачи сторонних заказчиков: почтовая аутентификация (SPF/DKIM/DMARC) и починка canonical со скоростью на WordPress. Имена заказчиков не раскрываются; подробности — по непосредственному запросу.</p>
+        <span class="hp-more">Смотреть клиентские задачи ↗</span>
+      </a>
     </div>
   </section>
 
-  <!-- Портфолио -->
-  <section id="portfolio" class="services">
-    <div class="container">
-      <div class="section-title">
-        <h2>Портфолио</h2>
-        <p>Проекты, в которых я участвовал</p>
-      </div>
-
-      <div class="aiwork-teaser">
-        <a class="aiwork-teaser-part" href="/ru/portfolio/AIWork/#cases">
-          <span class="aiwork-teaser-kicker">Свои проекты · 9</span>
-          <h3>Девять своих проектов</h3>
-          <p>Живые сборки с тестами, релизами и рабочей ссылкой — от платформы настольных игр до базы знаний.</p>
-          <div class="aiwork-teaser-stats">
-            <div><b>9</b><span>проектов</span></div>
-            <div><b>168</b><span>релизов</span></div>
-            <div><b>1 310</b><span>тестов</span></div>
-            <div><b>208</b><span>E2E</span></div>
-          </div>
-          <span class="aiwork-teaser-cta">Смотреть проекты</span>
-        </a>
-        <a class="aiwork-teaser-part aiwork-teaser-part--client" href="/ru/portfolio/AIWork/#clients">
-          <span class="aiwork-teaser-kicker">Работа на заказчиков · 2</span>
-          <h3>Две клиентские задачи</h3>
-          <p>Обезличенные задачи сторонних заказчиков: почтовая аутентификация (SPF/DKIM/DMARC) и починка canonical со скоростью на WordPress. Имена заказчиков не раскрываются; подробности — по непосредственному запросу.</p>
-          <span class="aiwork-teaser-cta">Смотреть клиентские задачи</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Блог -->
-  <section id="blog" class="portfolio">
-    <div class="container">
-      <div class="section-title">
-        <h2>Блог</h2>
-        <p>Заметки о проектах</p>
-      </div>
-
-      <ul id="portfolio-flters">
-        <li data-filter="*" class="filter-active">Теги</li>
-        <li data-filter=".django">django</li>
-        <li data-filter=".flask">flask</li>
-        <li data-filter=".python">python</li>
-      </ul>
-
-      <div class="portfolio-container">
-        <article class="portfolio-item flask">
-          <div class="portfolio-wrap">
-            <img src="/static/img/portfolio/portfolio-1.jpg" width="826" height="551" alt="" loading="lazy" decoding="async">
-            <div class="portfolio-info">
-              <h3><a href="/ru/posts/fifth_article/" class="portfolio-details-lightbox">Как Flask обрабатывает запросы</a></h3>
-              <p>Маршрутизация в Flask и декоратор route</p>
-              <div class="portfolio-links">
-                <a href="/ru/posts/fifth_article/" class="portfolio-details-lightbox" aria-label="Читать статью"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-caret-down-circle"></use></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="portfolio-item django">
-          <div class="portfolio-wrap">
-            <img src="/static/img/portfolio/portfolio-1.jpg" width="826" height="551" alt="" loading="lazy" decoding="async">
-            <div class="portfolio-info">
-              <h3><a href="/ru/posts/forth_article/" class="portfolio-details-lightbox">Продвинутый Django</a></h3>
-              <p>Разбираемся с ORM в Django и работаем с базой без SQL-запросов</p>
-              <div class="portfolio-links">
-                <a href="/ru/posts/forth_article/" class="portfolio-details-lightbox" aria-label="Читать статью"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-caret-down-circle"></use></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="portfolio-item django">
-          <div class="portfolio-wrap">
-            <img src="/static/img/portfolio/portfolio-1.jpg" width="826" height="551" alt="" loading="lazy" decoding="async">
-            <div class="portfolio-info">
-              <h3><a href="/ru/posts/login_in_django/" class="portfolio-details-lightbox">Система авторизации в Django</a></h3>
-              <p>Создаём модуль авторизации и разграничиваем права</p>
-              <div class="portfolio-links">
-                <a href="/ru/posts/login_in_django/" class="portfolio-details-lightbox" aria-label="Читать статью"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-caret-down-circle"></use></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="portfolio-item flask">
-          <div class="portfolio-wrap">
-            <img src="/static/img/portfolio/portfolio-1.jpg" width="826" height="551" alt="" loading="lazy" decoding="async">
-            <div class="portfolio-info">
-              <h3><a href="/ru/posts/third_article/" class="portfolio-details-lightbox">Flask с нуля</a></h3>
-              <p>Функции представления и маршруты</p>
-              <div class="portfolio-links">
-                <a href="/ru/posts/third_article/" class="portfolio-details-lightbox" aria-label="Читать статью"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-caret-down-circle"></use></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="portfolio-item flask">
-          <div class="portfolio-wrap">
-            <img src="/static/img/portfolio/portfolio-1.jpg" width="826" height="551" alt="" loading="lazy" decoding="async">
-            <div class="portfolio-info">
-              <h3><a href="/ru/posts/first_article/" class="portfolio-details-lightbox">Начинаем работать с Flask</a></h3>
-              <p>Разбираем основные концепции и возможности фреймворка</p>
-              <div class="portfolio-links">
-                <a href="/ru/posts/first_article/" class="portfolio-details-lightbox" aria-label="Читать статью"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-caret-down-circle"></use></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="portfolio-item django">
-          <div class="portfolio-wrap">
-            <img src="/static/img/portfolio/portfolio-1.jpg" width="826" height="551" alt="" loading="lazy" decoding="async">
-            <div class="portfolio-info">
-              <h3><a href="/ru/posts/models_in_django/" class="portfolio-details-lightbox">Django на практике</a></h3>
-              <p>Определяем модели для сайта городской библиотеки</p>
-              <div class="portfolio-links">
-                <a href="/ru/posts/models_in_django/" class="portfolio-details-lightbox" aria-label="Читать статью"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-caret-down-circle"></use></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="portfolio-item python">
-          <div class="portfolio-wrap">
-            <img src="/static/img/portfolio/portfolio-1.jpg" width="826" height="551" alt="" loading="lazy" decoding="async">
-            <div class="portfolio-info">
-              <h3><a href="/ru/posts/second_article/" class="portfolio-details-lightbox">Python в машинном обучении</a></h3>
-              <p>Как Python упрощает сложные вещи</p>
-              <div class="portfolio-links">
-                <a href="/ru/posts/second_article/" class="portfolio-details-lightbox" aria-label="Читать статью"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-caret-down-circle"></use></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="portfolio-item python">
-          <div class="portfolio-wrap">
-            <img src="/static/img/portfolio/portfolio-1.jpg" width="826" height="551" alt="" loading="lazy" decoding="async">
-            <div class="portfolio-info">
-              <h3><a href="/ru/posts/parsing_with_python/" class="portfolio-details-lightbox">Парсим на Python</a></h3>
-              <p>Модуль Pyparsing для новичков</p>
-              <div class="portfolio-links">
-                <a href="/ru/posts/parsing_with_python/" class="portfolio-details-lightbox" aria-label="Читать статью"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-caret-down-circle"></use></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="portfolio-item python">
-          <div class="portfolio-wrap">
-            <img src="/static/img/portfolio/portfolio-1.jpg" width="826" height="551" alt="" loading="lazy" decoding="async">
-            <div class="portfolio-info">
-              <h3><a href="/ru/posts/scraping/" class="portfolio-details-lightbox">Веб-скрапинг с помощью Python</a></h3>
-              <p>Обсуждаем скрапинг динамических страниц</p>
-              <div class="portfolio-links">
-                <a href="/ru/posts/scraping/" class="portfolio-details-lightbox" aria-label="Читать статью"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-caret-down-circle"></use></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Контакты -->
-  <section id="contact" class="contact">
-    <div class="container">
-      <div class="section-title">
-        <h2>Контакты</h2>
-        <p>Соцсети и электронная почта</p>
-      </div>
-
-      <div class="contact-grid">
-        <div class="info-box">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-map"></use></svg>
-          <h3>Город</h3>
-          <p>Москва</p>
-        </div>
-
-        <div class="info-box">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-share-alt"></use></svg>
-          <h3>GitHub</h3>
-          <div class="social-links">
-            <a href="https://github.com/TestSoulja" class="github" aria-label="GitHub"><svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bi-github"></use></svg></a>
-          </div>
-        </div>
-
-        <div class="info-box">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-envelope"></use></svg>
-          <h3>Эл. почта</h3>
-          <p><a href="mailto:testersoulja@gmail.com">testersoulja@gmail.com</a></p>
-        </div>
-
-        <div class="info-box">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#bx-paper-plane"></use></svg>
-          <h3>Telegram</h3>
-          <p><a href="https://t.me/TerTro">@TerTro</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  <div class="hp-columns">
+    <section id="resume" class="hp-panel">
+      <div class="hp-heading"><h2>Резюме</h2><a href="/static/pdf/SergeiEkker_ru.pdf">Резюме (PDF) ↗</a></div>
+      <details class="hp-details" open><summary>О себе</summary><div class="hp-detail"><p>Гейм-дизайн в социальном казино, затем девять самостоятельных проектов с живыми адресами, тестами и релизами.</p>
+<ul class="hp-facts"><li><strong>Опыт:</strong> KamaGames, 2021–2023; самостоятельные проекты с 2023 года.</li><li><strong>Стек:</strong> Python, Node.js, WebSocket, SQLite, Playwright, Git.</li><li><strong>Фокус:</strong> гейм-дизайн, баланс и ивенты, full-stack веб, тестирование.</li></ul>
+<div class="hp-actions"><a href="/static/pdf/SergeiEkker_ru.pdf">Резюме (PDF) ↗</a><a href="/ru/portfolio/AIWork/">Кейсы ↗</a><a href="https://github.com/TestSoulja" target="_blank" rel="noopener">GitHub ↗</a></div></div></details>
+      <details class="hp-details"><summary>Опыт работы</summary><div class="hp-detail"><div class="hp-entry"><div class="hp-entry-head"><strong>KamaGames — гейм-дизайнер</strong><span>Москва · 12.2021–05.2023</span></div><ul><li>Механики и баланс: ивенты, окно покупки сезонного пропуска, подарок другу, программа лояльности.</li><li>Дизайн-документация, конфиги ивентов и анализ результатов запуска; работа с командой и проверка реализованного.</li><li>Расчёты баланса автоматизированы на Python.</li></ul></div><div class="hp-entry"><div class="hp-entry-head"><strong>Самостоятельные проекты — дизайн и разработка</strong><span>2023–2026</span></div><ul><li>«Настольные игры онлайн»: 14 игр с ходами по очереди, лобби, комнаты, боты, часы, PWA и мобильный интерфейс; проект в проде, 770 тестов и 208 E2E-сценариев.</li><li>Сервис авторизации, визуализации Visual Lab, Python-тулкит MediaWorkers, Telegram-бот записи и этот двуязычный сайт.</li><li>Планы, ревью и релизы записаны в репозитории — <a href="/ru/portfolio/AIWork/">одиннадцать кейсов с проверками</a>.</li></ul></div></div></details>
+      <details class="hp-details"><summary>Образование</summary><div class="hp-detail"><div class="hp-entry"><div class="hp-entry-head"><strong>ГБОУ Школа № 1929</strong><span>Москва</span></div><div class="hp-entry-meta"><span style="color:var(--muted);font-size:14px">Среднее профессиональное</span><span>2004-2015</span></div></div><div class="hp-entry"><div class="hp-entry-head"><strong>МБЛ при Первом МГМУ им. И.М. Сеченова</strong><span>Москва</span></div><div class="hp-entry-meta"><span style="color:var(--muted);font-size:14px">Дополнительное образование</span><span>2013-2014</span></div></div><div class="hp-entry"><div class="hp-entry-head"><strong>РГХПУ им. С.Г. Строганова</strong><span>Москва</span></div><div class="hp-entry-meta"><span style="color:var(--muted);font-size:14px">Дополнительное образование</span><span>2014-2015</span></div></div><div class="hp-entry"><div class="hp-entry-head"><strong>НИУ ВШЭ (Высшая школа экономики)</strong><span>Москва</span></div><div class="hp-entry-meta"><span style="color:var(--muted);font-size:14px">Бакалавриат (Дизайн, медиа, коммуникации)</span><span>2015-2019</span></div></div></div></details>
+      <details class="hp-details"><summary>Навыки</summary><div class="hp-detail"><div class="hp-skill"><h4>Языки</h4><p>Родной русский, английский B1</p></div><div class="hp-skill"><h4>Программирование</h4><p>Python, JavaScript, Node.js, SQL (SQLite, MS SQL), Java, C#</p></div><div class="hp-skill"><h4>Инструменты</h4><p>Git, Playwright, Cloudflare Workers, Caddy, GitHub Pages, Autodesk 3ds Max, Unity, Adobe Photoshop, Visual Studio Code, Atlassian Jira, Atlassian Confluence</p></div><div class="hp-skill"><h4>Гейм-дизайн</h4><p>Механики и баланс, ивенты, дизайн-документация, анализ запусков</p></div><div class="hp-skill"><h4>Гибкие навыки</h4><p>Коммуникабельность, умение работать в команде, нестандартное творческое мышление, эмпатия, личная эффективность</p></div></div></details>
+      <details class="hp-details"><summary>Профессиональные интересы</summary><div class="hp-detail"><div class="hp-interests"><span>Программирование игр</span><span>Прототипирование</span><span>Гейм-дизайн</span><span>Дизайн локаций</span><span>Дизайн</span><span>Аналитика</span><span>Техническая литература</span><span>Веб-дизайн</span><span>Алгоритмы</span><span>Бэкенд</span><span>Структуры данных</span><span>Программное обеспечение</span><span>3D-моделирование</span><span>Фронтенд</span><span>Визуализация</span><span>Тестирование</span></div></div></details>
+    </section>
+    <section id="blog" class="hp-panel">
+      <div class="hp-heading"><h2>Блог</h2></div>
+      <ul id="portfolio-flters" class="hp-filters"><li data-filter="*" class="filter-active">Теги</li><li data-filter=".django">django</li><li data-filter=".flask">flask</li><li data-filter=".python">python</li></ul>
+      <div class="portfolio-container hp-posts"><a class="portfolio-item hp-post flask" href="/ru/posts/fifth_article/"><i>Flask</i><span>Как Flask обрабатывает запросы</span></a><a class="portfolio-item hp-post django" href="/ru/posts/forth_article/"><i>Django</i><span>Продвинутый Django</span></a><a class="portfolio-item hp-post django" href="/ru/posts/login_in_django/"><i>Django</i><span>Система авторизации в Django</span></a><a class="portfolio-item hp-post flask" href="/ru/posts/third_article/"><i>Flask</i><span>Flask с нуля</span></a><a class="portfolio-item hp-post flask" href="/ru/posts/first_article/"><i>Flask</i><span>Начинаем работать с Flask</span></a><a class="portfolio-item hp-post django" href="/ru/posts/models_in_django/"><i>Django</i><span>Django на практике</span></a><a class="portfolio-item hp-post python" href="/ru/posts/second_article/"><i>Python</i><span>Python в машинном обучении</span></a><a class="portfolio-item hp-post python" href="/ru/posts/parsing_with_python/"><i>Python</i><span>Парсим на Python</span></a><a class="portfolio-item hp-post python" href="/ru/posts/scraping/"><i>Python</i><span>Веб-скрапинг с помощью Python</span></a></div>
+    </section>
+  </div>
 </main>
+
+<footer id="contact">
+  <div class="hp-main">
+    <div class="hp-heading"><h2>Контакты</h2></div>
+    <div class="hp-contacts"><div><small>Город</small><span class="hp-contact-value">Москва</span></div><div><small>GitHub</small><a href="https://github.com/TestSoulja">TestSoulja ↗</a></div><div><small>Эл. почта</small><a href="mailto:testersoulja@gmail.com">testersoulja@gmail.com ↗</a></div><div><small>Telegram</small><a href="https://t.me/TerTro">@TerTro ↗</a></div></div>
+  </div>
+</footer>
+
 <script data-goatcounter="https://stats.testersoulja.space/count" async src="https://stats.testersoulja.space/count.js"></script>
 </body>
 </html>
