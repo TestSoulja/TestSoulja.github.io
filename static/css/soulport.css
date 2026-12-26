@@ -60,3 +60,29 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .page-post main{animation:sp-enter .45s ease-out both}
 @media(max-width:650px){.sp-inner-nav{position:relative;gap:10px 16px}.sp-inner-nav .sp-brand{flex-basis:100%}.aiwork-page .aiwork-hero{padding:18px}.page-post .portfolio-title{padding:12px 0}}
 @media(prefers-reduced-motion:reduce){.page-post main{animation:none}.aiwork-case,.aiwork-case-media img,.aiwork-more-card{transition:none!important}}
+
+/* Stage 3: distinct compositions, shared visual language */
+.home-page .hp-details{border:1px solid var(--rule);border-radius:14px;margin:12px 0;background:#0b150e;overflow:hidden}
+.home-page .hp-details summary{padding:18px 22px;cursor:pointer;transition:background .2s}
+.home-page .hp-details summary:hover,.home-page .hp-details[open] summary{background:#192c1c;color:var(--accent)}
+.home-page .hp-detail{padding:20px 24px}
+.home-page .hp-details[open] .hp-detail{animation:sp-enter .3s ease-out}
+.home-page .hp-entry{border-left:2px solid #527b42;padding-left:24px;margin:20px 0;position:relative}
+.home-page .hp-entry:before{content:"";position:absolute;left:-5px;top:8px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.home-page .hp-interests span{border-color:var(--rule);background:#152719}
+.aiwork-page .aiwork-case-media{overflow:hidden;background:#080f0a}
+.aiwork-page .aiwork-case-media img{transition:transform .35s ease}
+.aiwork-page .aiwork-case-body{padding:clamp(20px,3vw,36px)}
+.aiwork-page .aiwork-case--featured{border-color:#527b42}
+.aiwork-page .aiwork-index a:hover{color:var(--accent)}
+.sp-project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:24px}
+.sp-project-block{min-width:0;padding:24px;border:1px solid var(--rule);border-radius:16px;background:linear-gradient(145deg,#192b1c,#0a120d);transition:transform .2s,border-color .2s}
+.sp-project-block:hover{transform:translateY(-3px);border-color:var(--accent)}
+.sp-project-block h3{margin-top:0!important}
+.sp-project-block p:last-child{margin-bottom:0}
+.sp-feature-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:20px 0}
+.sp-feature-list p{margin:0;padding:18px;border:1px solid var(--rule);border-radius:12px;background:#142419}
+.sp-feature-list p:before{content:"";display:block;width:24px;height:3px;background:var(--accent);margin-bottom:12px;border-radius:4px}
+.sp-casino .portfolio-info>p:not(.sp-divider){border-left:2px solid #527b42;padding-left:16px}
+.sp-divider{height:1px;background:var(--rule);font-size:0;overflow:hidden;margin:28px 0}
+@media(prefers-reduced-motion:reduce){.home-page .hp-details[open] .hp-detail{animation:none}.sp-project-block,.aiwork-page .aiwork-case-media img{transition:none}}
