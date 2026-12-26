@@ -31,3 +31,32 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 @media(max-width:900px){.sp-shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.sp-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-shortcuts a{padding:14px}.home-page .hp-hero{min-height:350px}.sp-wave{opacity:.45}.home-page .hp-header{position:relative}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sp-wave,.home-page .hp-intro,.sp-shortcuts,::view-transition-old(root),::view-transition-new(root){animation:none!important}.sp-shortcuts a{transition:none}}
+
+/* Shared internal navigation and case presentation */
+.sp-inner-nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:14px clamp(16px,4vw,60px);background:#060b08f2;border-bottom:1px solid var(--rule);backdrop-filter:blur(16px)}
+.sp-inner-nav a{color:var(--muted);font-size:.9rem;text-decoration:none}
+.sp-inner-nav a:hover,.sp-inner-nav a[aria-current=page]{color:var(--accent)}
+.sp-inner-nav .sp-brand{font-size:1.1rem;font-weight:800;color:var(--ink);margin-right:auto;letter-spacing:.04em}
+.page-post .lang-switcher{top:auto;bottom:16px;right:16px;left:auto;z-index:30;background:#101c14;border-color:var(--rule)}
+.lang-switcher a.is-active,.lang-switcher a.is-active:hover{background:var(--accent);color:var(--on-accent)}
+.aiwork-page .aiwork-hero{position:relative;isolation:isolate;padding:clamp(20px,4vw,52px);border:1px solid var(--rule);border-radius:20px;background:radial-gradient(ellipse at 95% 0%,#23451d88,transparent 70%),#0a130d;overflow:hidden}
+.aiwork-hero h1 span,.aiwork-eyebrow,.aiwork-kicker,#clients .aiwork-kicker,.aiwork-link,.aiwork-skill-num,.aiwork-case-kicker,.aiwork-metrics b{color:var(--accent)}
+.aiwork-btn--primary,.aiwork-btn--primary:hover{background:var(--accent);color:var(--on-accent);box-shadow:none}
+.aiwork-case,.aiwork-skill,.aiwork-more-card,.aiwork-steps li,.aiwork-metrics li,.aiwork-note,.aiwork-index{background:#101c14;border-color:var(--rule);border-radius:16px}
+.aiwork-case:hover,#clients .aiwork-case:hover,.aiwork-more-card:hover{border-color:var(--accent)}
+.aiwork-points li::before,#clients .aiwork-points li::before{border-color:var(--accent)}
+.aiwork-link:hover,.aiwork-footer a:hover{color:#a8f078}
+.aiwork-chips li{background:#192c1c;border-color:var(--rule);color:var(--ink)}
+.aiwork-more-icon{background:var(--accent)}
+.aiwork-page #clients{border-color:var(--rule)}
+.page-post:not(.aiwork-page) .portfolio-details{padding:clamp(24px,6vw,80px) 0}
+.page-post:not(.aiwork-page) .portfolio-details .container{max-width:1100px;margin:auto;padding:0 20px}
+.page-post:not(.aiwork-page) .portfolio-details .row{display:block;margin:0}
+.page-post:not(.aiwork-page) .portfolio-details .col-lg-8{width:100%;max-width:none;flex:none}
+.page-post .portfolio-title{font-size:clamp(36px,6vw,76px);letter-spacing:-.04em;padding:32px 0;color:var(--ink)}
+.page-post .portfolio-info{background:linear-gradient(145deg,#152719,#0a120d);border:1px solid var(--rule);border-radius:20px;padding:clamp(20px,4vw,48px);line-height:1.8}
+.page-post .portfolio-info h3{color:var(--accent);margin-top:24px}
+.page-post .portfolio-info p{overflow-wrap:anywhere}
+.page-post main{animation:sp-enter .45s ease-out both}
+@media(max-width:650px){.sp-inner-nav{position:relative;gap:10px 16px}.sp-inner-nav .sp-brand{flex-basis:100%}.aiwork-page .aiwork-hero{padding:18px}.page-post .portfolio-title{padding:12px 0}}
+@media(prefers-reduced-motion:reduce){.page-post main{animation:none}.aiwork-case,.aiwork-case-media img,.aiwork-more-card{transition:none!important}}
