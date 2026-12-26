@@ -14,3 +14,6 @@ Entry 450ms, hover 200ms, native smooth anchors, cross-document view transitions
 
 ## Acceptance
 No invented metrics, no removed content, no broken URLs. Compare original resume/portfolio/footer markup, check both languages, verify commit and live deployment. Keep experimental /soulport/ separate until migration is verified.
+
+## Implementation checkpoint
+All ten EN/RU pages migrated to soulport.css?v=4. Static audit at 99fd5caf769114c86558ca7def21f382ccb0014b: no missing local file references, same-page anchors or duplicate IDs. Browser QA remains open: runtime DNS cannot resolve GitHub Pages; deployment run 52017594189 was pending when checked. Do not mark visual acceptance complete until browser checks at target widths pass.
