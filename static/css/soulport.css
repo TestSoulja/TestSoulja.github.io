@@ -86,3 +86,21 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .sp-casino .portfolio-info>p:not(.sp-divider){border-left:2px solid #527b42;padding-left:16px}
 .sp-divider{height:1px;background:var(--rule);font-size:0;overflow:hidden;margin:28px 0}
 @media(prefers-reduced-motion:reduce){.home-page .hp-details[open] .hp-detail{animation:none}.sp-project-block,.aiwork-page .aiwork-case-media img{transition:none}}
+
+/* Stage 4 — continuous abstract atmosphere and responsive motion */
+body{isolation:isolate}
+body::before,body.page-post::before{inset:0;height:100%;background:radial-gradient(ellipse at 82% 12%,#244b2438,transparent 48%),radial-gradient(ellipse at 12% 85%,#244b2426,transparent 52%),#060b08;pointer-events:none}
+body::after{content:"";position:fixed;inset:-15%;z-index:-1;pointer-events:none;background:repeating-radial-gradient(ellipse at 95% 85%,transparent 0 19px,#83e74b0b 20px 21px,transparent 22px 35px);mask-image:linear-gradient(115deg,transparent 25%,#000 80%);animation:sp-atmosphere 36s ease-in-out infinite alternate}
+@keyframes sp-atmosphere{from{transform:translate3d(-2%,0,0) rotate(-3deg)}to{transform:translate3d(2%,-3%,0) rotate(3deg)}}
+.home-page .hp-hero{border:1px solid #304a35;box-shadow:inset 0 0 80px #0b180d}
+.sp-shortcuts a,.aiwork-case,.sp-project-block{position:relative;overflow:hidden}
+.sp-shortcuts a:focus-visible,.sp-project-block:focus-within{border-color:var(--accent)}
+.sp-shortcuts a:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(125deg,transparent 30%,#a8f07814 50%,transparent 70%);transform:translateX(-110%);transition:transform .55s ease}
+.sp-shortcuts a:hover:after{transform:translateX(110%)}
+@keyframes sp-page-out{to{opacity:0;transform:translateY(-5px)}}
+@keyframes sp-page-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+::view-transition-old(root){animation:sp-page-out .18s ease both}
+::view-transition-new(root){animation:sp-page-in .32s ease both}
+@media(max-width:600px){html{scroll-padding-top:20px}.home-page .hp-main{padding-inline:16px}.home-page .hp-hero{padding:32px 18px;min-height:320px}.home-page .hp-identity h1{font-size:clamp(38px,11vw,64px)}.home-page .hp-portrait{float:none;margin:0 0 12px}.sp-shortcuts{gap:10px;margin:16px 0 30px}.sp-shortcuts a{min-height:120px}.sp-shortcuts strong{overflow-wrap:anywhere}.sp-inner-nav a{min-height:44px;display:inline-flex;align-items:center}.sp-inner-nav{gap:0 16px}.page-post .lang-switcher,.home-page .lang-switcher{bottom:max(10px,env(safe-area-inset-bottom));right:10px}.home-page .hp-detail{padding:16px}.home-page .hp-entry{padding-left:14px}.home-page .hp-entry-head{flex-wrap:wrap}.aiwork-page .aiwork-case-body{padding:18px}body::after{animation:none;opacity:.6}}
+@media(hover:none){.sp-shortcuts a:hover,.sp-project-block:hover,.aiwork-case:hover{transform:none}.sp-shortcuts a:after{display:none}}
+@media(prefers-reduced-motion:reduce){body::after,::view-transition-old(root),::view-transition-new(root){animation:none!important}.sp-shortcuts a:after{transition:none}}
