@@ -20,7 +20,7 @@
     }
   }
 
-  if (navToggle && navbar) {
+  if (navToggle) {
     navToggle.addEventListener("click", function () {
       var open = navbar.classList.toggle("navbar-mobile");
       navToggle.setAttribute("aria-expanded", open ? "true" : "false");
@@ -32,71 +32,89 @@
   }
 
   /* ------------------------------------------------------------------ *
-   * Home page: native anchor scrolling and active navigation link
+   * Section switching
    * ------------------------------------------------------------------ */
-  var sectionIds = ["header", "resume", "portfolio", "contact"];
-  var navLinks = select("#navbar .nav-link", true);
+  function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
 
-  function setActiveNav(hash) {
+  function showSection(hash) {
+    var section = select(hash);
+    var header = select("#header");
+    if (!section || !header) return false;
+
+    var navLinks = select("#navbar .nav-link", true);
     navLinks.forEach(function (item) {
       item.classList.toggle("active", item.getAttribute("href") === hash);
     });
-  }
 
-  function pageSections() {
-    return sectionIds
-      .map(function (id) { return document.getElementById(id); })
-      .filter(Boolean)
-      .sort(function (a, b) { return a.offsetTop - b.offsetTop; });
-  }
+    closeMobileNav();
 
-  function updateActiveNav() {
-    var current = "#header";
-    var marker = window.scrollY + Math.min(window.innerHeight * 0.35, 220);
-    pageSections().forEach(function (section) {
-      if (section.offsetTop <= marker) current = "#" + section.id;
-    });
-    setActiveNav(current);
-  }
-
-  if (select("#resume")) {
-    var navTicking = false;
-    window.addEventListener("scroll", function () {
-      if (navTicking) return;
-      navTicking = true;
-      window.requestAnimationFrame(function () {
-        navTicking = false;
-        updateActiveNav();
+    if (hash === "#header") {
+      header.classList.remove("header-top");
+      select("section", true).forEach(function (item) {
+        item.classList.remove("section-show");
       });
-    }, { passive: true });
-    window.addEventListener("hashchange", updateActiveNav);
-    window.addEventListener("load", updateActiveNav);
+      return true;
+    }
+
+    if (!header.classList.contains("header-top")) {
+      header.classList.add("header-top");
+      window.setTimeout(function () {
+        select("section", true).forEach(function (item) {
+          item.classList.remove("section-show");
+        });
+        section.classList.add("section-show");
+      }, 350);
+    } else {
+      select("section", true).forEach(function (item) {
+        item.classList.remove("section-show");
+      });
+      section.classList.add("section-show");
+    }
+
+    return true;
   }
 
-  navLinks.forEach(function (link) {
-    link.addEventListener("click", function () {
-      closeMobileNav();
+  document.querySelectorAll('#navbar .nav-link').forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      if (showSection(this.hash)) {
+        event.preventDefault();
+        scrollToTop();
+      }
     });
   });
 
+  /* Show the section referenced by the URL hash on load */
+  window.addEventListener("load", function () {
+    var hash = window.location.hash;
+    if (!hash) return;
+
+    var initial = select(hash);
+    if (!initial) return;
+
+    select("#header").classList.add("header-top");
+    select("#navbar .nav-link", true).forEach(function (item) {
+      item.classList.toggle("active", item.getAttribute("href") === hash);
+    });
+
+    window.setTimeout(function () {
+      initial.classList.add("section-show");
+    }, 350);
+    scrollToTop();
+  });
+
   /* ------------------------------------------------------------------ *
-   * Language switcher: keep the current section and scroll position
+   * Language switcher: stay in the same section and scroll position
    * ------------------------------------------------------------------ */
   var VIEW_KEY = "lang-view";
   var langLinks = select(".lang-switcher a", true);
 
   function currentSectionHash() {
-    var hash = window.location.hash;
-    if (hash && sectionIds.some(function (id) { return hash === "#" + id; })) {
-      return hash;
-    }
-    if (!select("#resume") || window.scrollY < 20) return "";
-    var current = "";
-    var marker = window.scrollY + window.innerHeight * 0.35;
-    pageSections().forEach(function (section) {
-      if (section.offsetTop <= marker && section.id !== "header") current = "#" + section.id;
-    });
-    return current;
+    var header = select("#header");
+    if (!header || !header.classList.contains("header-top")) return "";
+    var shown = select("section.section-show");
+    return shown && shown.id ? "#" + shown.id : "";
   }
 
   function rememberView(targetPath) {
@@ -125,12 +143,11 @@
     if ((saved.hash || "") !== (window.location.hash || "")) return;
     if (!saved.y) return;
 
-    window.requestAnimationFrame(function () {
+    window.setTimeout(function () {
       var max = Math.max(document.documentElement.scrollHeight - window.innerHeight, 0);
       var top = saved.max > 0 ? Math.round(saved.y / saved.max * max) : 0;
-      window.scrollTo(0, Math.min(top, max));
-      updateActiveNav();
-    });
+      window.scrollTo({ top: Math.min(top, max), behavior: "auto" });
+    }, 500);
   }
 
   window.addEventListener("load", restoreView);
