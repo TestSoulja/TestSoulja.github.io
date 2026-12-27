@@ -7,19 +7,21 @@
 
 | Что | Где |
 | --- | --- |
-| Секция EN | `index.html`, `<section id="resume" class="hp-panel">` |
+| Секция EN | `index.html`, `<section id="resume" class="about">` |
 | Секция RU | `ru/index.html`, то же место |
-| Стили | `static/css/style.css`: `.hp-details`, `.hp-detail`, `.hp-entry`, `.hp-entry-head`, `.hp-skill`, `.hp-interests` |
+| Стили | `static/css/style.css`: `.about-me`, `.resume-*`, `.experience`, `.education`, `.skills`, `.interests` |
 | PDF EN | `static/pdf/SergeiEkker_en.pdf` |
 | PDF RU | `static/pdf/SergeiEkker_ru.pdf` |
 | Исходники PDF | `_notes/resume-src/resume-en.html`, `resume-ru.html`, `resume.css` |
 
 ## Структура секции
 
-Секция — отдельный блок `#resume` на главной (после Portfolio, перед Contacts) с пятью `<details class="hp-details">`:
-About (раскрыт) → Experience → Education → Skills → Professional interests. Внутри `.hp-detail`
-полное содержимое: факты и кнопки в About, `.hp-entry` для опыта и образования, `.hp-skill`
-для навыков, `.hp-interests` для интересов. Стили секции привязаны к `.home-page`.
+`main.js` открывает `#resume` из меню или по прямой ссылке `/#resume` и `/ru/#resume`.
+Шапка сворачивается, секция получает класс `.section-show`. Все пять блоков идут подряд:
+о себе → опыт → образование → навыки → профессиональные интересы. В первом блоке —
+фото, вводный текст `.resume-lead`, факты `.resume-facts` и ссылки `.resume-actions`
+на PDF своего языка, кейс-бук и GitHub. При проверке переключить EN↔RU внутри резюме:
+должны сохраниться секция и относительная позиция прокрутки.
 
 ## Правила контента
 

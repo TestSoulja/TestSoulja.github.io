@@ -9,10 +9,10 @@ no framework, no package manager.
 
 | Path | Contents |
 | --- | --- |
-| `index.html` | home page: resume, AI-work teaser, short portfolio, contacts |
+| `index.html` | home screen and three switchable sections: resume, portfolio teaser, contacts |
 | `ru/` | Russian mirror of the home page and the portfolio pages |
 | `portfolio/` | project pages: `AIWork/` (case book), `PersonalProjects/`, `SocialCasino/`, `TelegramBots/` |
-| `static/css/style.css` | one stylesheet for both languages: neutral graphite palette, warm orange accent, system fonts, no external font requests |
+| `static/css/style.css` | shared styles: pixel-art home background (`/static/img/bg.jpg`), blue accents, Open Sans, Poppins and Raleway from Google Fonts |
 | `static/img/` | icons, project screenshots; `aiwork/` holds the case-book covers (1200×750) |
 | `static/pdf/` | resume PDFs, EN and RU |
 | `static/js/`, `static/assets/` | site scripts and vendored icons/fonts |
@@ -41,7 +41,8 @@ there is no horizontal scroll at 390 / 768 / 1024 / 1440 px.
 
 ## Deploy
 
-Commit to `main` and push. GitHub Pages publishes from the branch root in one to two
+After the owner reviews the preview and authorizes deployment, commit to `main` and push.
+GitHub Pages publishes from the branch root in one to two
 minutes; then the live pages are worth a look:
 
 - https://testsoulja.github.io/
@@ -53,16 +54,18 @@ There is no staging copy: what is pushed is what is live.
 ## Rules that are easy to break
 
 - **The public site has 10 HTML pages:** two home pages (`/` and `/ru/`) and eight
-  portfolio/case-book pages in EN and RU.
+  portfolio/case-book pages in EN and RU. Each includes one GoatCounter script.
+  The design comes from `68556f0`. Use `c160a4c` as the restored baseline: it excludes
+  the blog, SOULPORT and maintenance pages.
 - **EN and RU are mirrors.** A change in one language is repeated in the other, translated,
   not copied.
-- **The stylesheet is cached by version.** `style.css?v=9` in the `<link>`: after editing
-  the CSS, raise the number on every page that uses it, or browsers keep the old file.
-  `main.js?v=4` is loaded by both home pages only.
-- **The home page is a normal scrolling document.** Navigation uses native `#header`,
-  `#resume`, `#portfolio`, `#contact` anchors; sections are not overlays and are all visible.
-  The EN↔RU switcher keeps the current hash and proportional scroll position through
-  `sessionStorage`. Mobile navigation and the lightbox stay in `main.js`.
+- **Versioned assets:** bump `style.css?v=10` on all ten pages when editing CSS.
+  Bump `main.js?v=5` on both home pages when editing the script.
+- **Home navigation:** `main.js` collapses the header (`.header-top`) and displays
+  one section (`.section-show`) at a time. `#header` returns to the home screen.
+  Test menu clicks and direct loads of `#resume`, `#portfolio` and `#contact`.
+  The EN↔RU switcher links to the active section and restores relative scroll position
+  via `sessionStorage`. Mobile navigation and the lightbox also live in `main.js`.
 - **Numbers come from commands, not from memory.** The AI-work case book states counts of
   projects, releases and tests; `_notes/portfolio-aiwork.md` records the exact queries
   behind them and what to update when a number changes. Days worked, prompt counts,
@@ -78,7 +81,7 @@ WordPress canonical and speed fix) with no client names, domains or contacts. Th
 into two links — own projects to `#cases`, client work to `#clients` — and the case-book nav and metrics
 show nine own projects and two client tasks separately. Case covers are real screenshots of the running
 apps, mounted on the app's own palette; the data on them is synthetic, and the two client cases use drawn
-covers instead. The newest own case is Psybase, a knowledge base on mental disorders.
+covers instead.
 
 Numbers currently on the page: 9 own projects, 2 client tasks (11 total), 168 tagged releases,
 1,310 automated tests, 208 E2E scenarios. Releases, tests and E2E come from the nine own projects;
